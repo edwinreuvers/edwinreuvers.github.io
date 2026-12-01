@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="323.769914pt" height="376.528878pt" viewBox="0 0 323.769914 376.528878" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T15:18:36.282196</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.528878 
+L 323.769914 376.528878 
+L 323.769914 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.665193 174.261661 
+L 139.831463 174.261661 
+L 139.831463 81.206056 
+L 45.665193 81.206056 
+z
+" clip-path="url(#pd0daad52a9)" style="fill: #ff7f0e; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.29993 174.261661 
+Q 86.626199 174.261661 150.163614 174.261661 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 145.763614 172.061661 
+L 150.163614 174.261661 
+L 145.763614 176.461661 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 45.665193 189.013649 
+Q 45.665193 129.132145 45.665193 71.039495 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 43.465193 75.439495 
+L 45.665193 71.039495 
+L 47.865193 75.439495 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- x -->
+    <g transform="translate(151.688735 184.372773) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-59" d="M 102 3098 
+L 1152 1581 
+L 51 0 
+L 672 0 
+L 1120 698 
+C 1242 883 1344 1050 1446 1235 
+L 1459 1235 
+C 1568 1050 1670 877 1792 698 
+L 2253 0 
+L 2886 0 
+L 1805 1600 
+L 2861 3098 
+L 2246 3098 
+L 1818 2438 
+C 1709 2272 1606 2112 1504 1933 
+L 1491 1933 
+C 1389 2106 1293 2259 1171 2432 
+L 730 3098 
+L 102 3098 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-59"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- n -->
+    <g transform="translate(41.031868 70.561048) rotate(-90) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-4f" d="M 467 0 
+L 1030 0 
+L 1030 1862 
+C 1030 1958 1043 2054 1069 2125 
+C 1171 2438 1459 2701 1824 2701 
+C 2355 2701 2541 2285 2541 1786 
+L 2541 0 
+L 3104 0 
+L 3104 1843 
+C 3104 2906 2438 3162 2010 3162 
+C 1498 3162 1139 2874 986 2586 
+L 973 2586 
+L 941 3098 
+L 442 3098 
+C 461 2842 467 2586 467 2259 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-4f"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $n_{SS}=\frac{f_1}{f_1+g_1}$ -->
+    <g transform="translate(72.398328 130.428859) scale(0.11 -0.11)">
+     <defs>
+      <path id="MinionPro-ItSubh-4f" d="M 2963 640 
+C 2797 474 2605 358 2554 358 
+C 2515 358 2509 422 2547 589 
+C 2656 1030 2765 1472 2861 1914 
+C 3053 2739 2886 2842 2739 2842 
+C 2630 2842 2515 2797 2355 2707 
+C 2067 2534 1581 2138 1139 1510 
+L 1126 1510 
+L 1286 2182 
+C 1389 2618 1376 2842 1242 2842 
+C 1088 2842 710 2611 384 2240 
+L 448 2131 
+C 608 2285 787 2406 845 2406 
+C 883 2406 902 2355 851 2138 
+C 698 1421 518 678 339 -32 
+L 378 -70 
+C 499 -26 653 19 813 45 
+C 890 422 979 794 1050 1094 
+C 1370 1651 2118 2470 2394 2470 
+C 2483 2470 2534 2381 2445 1997 
+C 2330 1530 2221 1062 2106 595 
+C 1990 102 2035 -70 2182 -70 
+C 2330 -70 2675 134 3040 531 
+L 2963 640 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-ItSubh-34" d="M 230 1216 
+C 237 787 243 442 250 288 
+C 378 141 826 -96 1318 -96 
+C 2035 -96 2694 371 2694 1120 
+C 2694 1594 2406 1939 1978 2272 
+L 1792 2419 
+C 1453 2682 1197 2912 1197 3296 
+C 1197 3718 1485 4083 1926 4083 
+C 2496 4083 2669 3610 2714 3149 
+L 2848 3168 
+C 2854 3462 2842 3770 2867 4045 
+C 2816 4058 2714 4102 2592 4147 
+C 2413 4211 2195 4250 1990 4250 
+C 1242 4250 723 3770 723 3117 
+C 723 2586 1133 2240 1421 2003 
+L 1581 1869 
+C 1952 1562 2182 1318 2182 934 
+C 2182 422 1888 77 1395 77 
+C 698 77 416 723 352 1235 
+L 230 1216 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-1e" d="M 3213 1978 
+L 3213 2253 
+L 301 2253 
+L 301 1978 
+L 3213 1978 
+z
+M 3213 858 
+L 3213 1133 
+L 301 1133 
+L 301 858 
+L 3213 858 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-ItSubh-47" d="M 486 2726 
+L 301 2573 
+L 314 2515 
+L 832 2515 
+C 723 1882 634 1350 474 416 
+C 262 -838 115 -1107 32 -1203 
+C -38 -1280 -147 -1338 -256 -1338 
+C -371 -1338 -570 -1274 -672 -1171 
+C -704 -1139 -730 -1133 -781 -1171 
+C -870 -1242 -947 -1350 -947 -1427 
+C -947 -1568 -736 -1683 -557 -1683 
+C -390 -1683 -122 -1581 154 -1293 
+C 531 -890 730 -461 947 627 
+C 1107 1395 1178 1792 1299 2502 
+L 1926 2566 
+L 2048 2726 
+L 1344 2726 
+C 1542 3962 1741 4307 1997 4307 
+C 2131 4307 2266 4230 2394 4083 
+C 2432 4032 2490 4038 2541 4070 
+C 2598 4115 2688 4224 2688 4320 
+C 2694 4422 2541 4582 2330 4582 
+C 2080 4582 1709 4384 1427 4070 
+C 1139 3744 979 3245 877 2726 
+L 486 2726 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-12" d="M 2406 0 
+L 2406 122 
+C 1830 166 1798 224 1798 698 
+L 1798 4064 
+C 1466 3923 1082 3802 691 3731 
+L 691 3622 
+L 960 3610 
+C 1267 3597 1293 3565 1293 3219 
+L 1293 698 
+C 1293 230 1261 166 685 122 
+L 685 0 
+L 2406 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-c" d="M 3213 1421 
+L 3213 1696 
+L 1920 1696 
+L 1920 2976 
+L 1594 2976 
+L 1594 1696 
+L 301 1696 
+L 301 1421 
+L 1594 1421 
+L 1594 0 
+L 1920 0 
+L 1920 1421 
+L 3213 1421 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-ItSubh-48" d="M 2899 2803 
+C 2771 2720 2541 2656 2214 2662 
+C 2080 2784 1901 2842 1696 2842 
+C 1485 2842 1171 2739 902 2534 
+C 582 2285 352 1869 352 1427 
+C 352 992 538 730 915 653 
+C 608 467 518 358 518 256 
+C 512 179 602 51 762 -58 
+C 77 -403 -326 -704 -333 -979 
+C -339 -1376 192 -1683 768 -1683 
+C 1370 -1683 2266 -1286 2266 -774 
+C 2266 -525 2029 -269 1427 64 
+C 1139 224 973 352 973 461 
+C 973 525 1018 595 1082 646 
+C 1408 710 1709 877 1882 1018 
+C 2125 1210 2387 1562 2387 2042 
+C 2387 2202 2368 2304 2336 2406 
+C 2406 2413 2451 2413 2496 2419 
+C 2605 2445 2771 2528 2944 2726 
+L 2899 2803 
+z
+M 1210 877 
+C 992 877 819 1082 819 1472 
+C 819 1856 934 2163 1075 2368 
+C 1190 2541 1350 2650 1530 2650 
+C 1805 2650 1946 2381 1946 2016 
+C 1946 1286 1562 877 1210 877 
+z
+M 1030 -1446 
+C 589 -1446 173 -1210 173 -877 
+C 173 -614 486 -339 890 -154 
+C 986 -198 1146 -301 1357 -429 
+C 1651 -614 1824 -774 1824 -954 
+C 1824 -1222 1536 -1446 1030 -1446 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MinionPro-ItSubh-4f" transform="translate(0 0.804688)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(51.299957 -12.517188) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(83.21993 -12.517188) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-1e" transform="translate(132.600198 0.804688)"/>
+     <use xlink:href="#MinionPro-ItSubh-47" transform="translate(264.890125 52.884375) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-12" transform="translate(282.950105 43.559063) scale(0.49)"/>
+     <use xlink:href="#MinionPro-ItSubh-47" transform="translate(208.890125 -34.389062) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-12" transform="translate(226.950105 -43.714375) scale(0.49)"/>
+     <use xlink:href="#MinionPro-Subh-c" transform="translate(262.153288 -34.389062) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-48" transform="translate(311.181236 -34.389062) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-12" transform="translate(339.181214 -43.714375) scale(0.49)"/>
+     <path d="M 208.890125 21.976562 
+L 208.890125 28.226562 
+L 363.716408 28.226562 
+L 363.716408 21.976562 
+L 208.890125 21.976562 
+z
+"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $h$ -->
+    <g transform="translate(136.581463 191.456109) scale(0.13 -0.13)">
+     <defs>
+      <path id="MinionPro-ItSubh-49" d="M 2874 634 
+C 2701 480 2502 358 2432 358 
+C 2387 358 2374 403 2413 563 
+L 2739 2016 
+C 2899 2714 2752 2842 2598 2842 
+C 2490 2842 2349 2797 2182 2701 
+C 1926 2554 1459 2234 992 1594 
+L 979 1594 
+L 1581 4390 
+C 1613 4538 1606 4582 1555 4582 
+C 1472 4582 1152 4410 640 4358 
+L 621 4243 
+L 800 4243 
+C 1062 4237 1088 4218 1018 3859 
+C 762 2547 480 1222 198 -32 
+L 237 -77 
+C 371 -26 525 13 672 38 
+C 730 346 845 915 909 1190 
+C 1242 1779 1984 2490 2253 2490 
+C 2342 2490 2381 2387 2298 2042 
+L 1958 538 
+C 1856 83 1901 -77 2048 -77 
+C 2214 -77 2598 147 2931 525 
+L 2874 634 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(0 0.40625)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- A -->
+    <g transform="translate(7.2 62.344935) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-22" d="M 2662 1107 
+L 2995 0 
+L 4051 0 
+L 2707 4314 
+L 1427 4314 
+L 115 0 
+L 1120 0 
+L 1427 1107 
+L 2662 1107 
+z
+M 1568 1837 
+L 1824 2752 
+C 1894 3002 1958 3328 2022 3584 
+L 2035 3584 
+C 2099 3328 2176 3008 2253 2752 
+L 2522 1837 
+L 1568 1837 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-22"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- Steady-state -->
+    <g transform="translate(59.623062 43.394935) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-34" d="M 269 211 
+C 499 58 954 -70 1370 -70 
+C 2387 -70 2874 512 2874 1178 
+C 2874 1811 2509 2163 1779 2445 
+C 1184 2675 922 2874 922 3277 
+C 922 3571 1146 3923 1734 3923 
+C 2125 3923 2413 3802 2547 3718 
+L 2701 4173 
+C 2515 4282 2189 4384 1754 4384 
+C 915 4384 358 3885 358 3213 
+C 358 2611 794 2240 1498 1984 
+C 2080 1766 2310 1530 2310 1133 
+C 2310 698 1978 397 1408 397 
+C 1024 397 666 518 416 678 
+L 269 211 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-55" d="M 595 3674 
+L 595 3098 
+L 115 3098 
+L 115 2669 
+L 595 2669 
+L 595 979 
+C 595 614 659 339 813 166 
+C 947 19 1158 -70 1421 -70 
+C 1638 -70 1811 -32 1920 6 
+L 1894 435 
+C 1811 410 1722 397 1568 397 
+C 1254 397 1146 614 1146 998 
+L 1146 2669 
+L 1952 2669 
+L 1952 3098 
+L 1146 3098 
+L 1146 3840 
+L 595 3674 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-46" d="M 2957 1446 
+C 2970 1510 2976 1594 2976 1709 
+C 2976 2278 2714 3162 1696 3162 
+C 794 3162 243 2432 243 1498 
+C 243 563 813 -70 1766 -70 
+C 2259 -70 2605 38 2803 128 
+L 2701 531 
+C 2496 442 2246 371 1843 371 
+C 1274 371 794 685 781 1446 
+L 2957 1446 
+z
+M 787 1850 
+C 832 2240 1075 2758 1651 2758 
+C 2285 2758 2438 2202 2432 1850 
+L 787 1850 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-42" d="M 2643 1901 
+C 2643 2515 2413 3162 1466 3162 
+C 1075 3162 698 3053 442 2893 
+L 570 2515 
+C 787 2662 1088 2746 1382 2746 
+C 2016 2752 2086 2285 2086 2035 
+L 2086 1971 
+C 890 1978 224 1568 224 819 
+C 224 371 544 -70 1171 -70 
+C 1613 -70 1946 147 2118 390 
+L 2138 390 
+L 2182 0 
+L 2688 0 
+C 2656 211 2643 474 2643 742 
+L 2643 1901 
+z
+M 2099 1043 
+C 2099 992 2093 928 2074 864 
+C 1984 602 1722 346 1312 346 
+C 1030 346 787 512 787 883 
+C 787 1485 1485 1594 2099 1581 
+L 2099 1043 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-45" d="M 2579 4544 
+L 2579 2694 
+L 2566 2694 
+C 2426 2938 2112 3162 1632 3162 
+C 883 3162 237 2534 243 1504 
+C 243 563 826 -70 1574 -70 
+C 2080 -70 2451 192 2618 538 
+L 2637 538 
+L 2662 0 
+L 3162 0 
+C 3149 211 3136 525 3136 800 
+L 3136 4544 
+L 2579 4544 
+z
+M 2579 1299 
+C 2579 1210 2573 1133 2554 1056 
+C 2451 640 2106 384 1728 384 
+C 1126 384 813 902 813 1530 
+C 813 2208 1158 2720 1741 2720 
+C 2163 2720 2470 2426 2554 2074 
+C 2573 2003 2579 1907 2579 1837 
+L 2579 1299 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-5a" d="M 58 3098 
+L 1197 243 
+C 1229 173 1242 128 1242 96 
+C 1242 64 1222 19 1197 -38 
+C 1062 -326 877 -544 723 -666 
+C 557 -806 371 -896 230 -941 
+L 371 -1408 
+C 512 -1382 781 -1286 1062 -1050 
+C 1446 -710 1722 -173 2125 890 
+L 2970 3098 
+L 2374 3098 
+L 1760 1280 
+C 1683 1056 1619 819 1562 634 
+L 1549 634 
+C 1498 819 1421 1062 1344 1267 
+L 672 3098 
+L 58 3098 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-e" d="M 192 1933 
+L 192 1523 
+L 1773 1523 
+L 1773 1933 
+L 192 1933 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-54" d="M 256 147 
+C 474 19 787 -70 1126 -70 
+C 1850 -70 2278 314 2278 864 
+C 2278 1325 1997 1594 1466 1792 
+C 1062 1952 883 2067 883 2323 
+C 883 2554 1062 2746 1395 2746 
+C 1683 2746 1907 2637 2029 2560 
+L 2163 2970 
+C 1997 3078 1722 3162 1408 3162 
+C 749 3162 339 2752 339 2253 
+C 339 1882 602 1581 1165 1376 
+C 1574 1222 1734 1082 1734 813 
+C 1734 550 1542 352 1139 352 
+C 858 352 563 467 390 570 
+L 256 147 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-34"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(49 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(81.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-42" transform="translate(131.59375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-45" transform="translate(179.796875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-5a" transform="translate(236.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-e" transform="translate(282.890625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(313.59375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(353.1875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-42" transform="translate(386.28125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(434.078125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(466.578125 0)"/>
+    </g>
+    <!--  isometric distribution -->
+    <g transform="translate(37.65228 56.594935) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-1" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-4a" d="M 1030 0 
+L 1030 3098 
+L 467 3098 
+L 467 0 
+L 1030 0 
+z
+M 749 4320 
+C 538 4320 397 4160 397 3968 
+C 397 3776 531 3622 736 3622 
+C 960 3622 1094 3776 1094 3968 
+C 1094 4166 954 4320 749 4320 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-50" d="M 1779 3162 
+C 928 3162 243 2554 243 1523 
+C 243 544 896 -70 1728 -70 
+C 2470 -70 3270 429 3270 1574 
+C 3270 2515 2669 3162 1779 3162 
+z
+M 1766 2739 
+C 2432 2739 2694 2080 2694 1555 
+C 2694 858 2291 352 1754 352 
+C 1203 352 819 864 819 1542 
+C 819 2125 1107 2739 1766 2739 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-4e" d="M 467 0 
+L 1018 0 
+L 1018 1862 
+C 1018 1958 1030 2061 1062 2138 
+C 1152 2419 1414 2701 1760 2701 
+C 2189 2701 2406 2349 2406 1856 
+L 2406 0 
+L 2957 0 
+L 2957 1914 
+C 2957 2016 2976 2112 3002 2195 
+C 3104 2464 3347 2701 3674 2701 
+C 4122 2701 4346 2349 4346 1747 
+L 4346 0 
+L 4896 0 
+L 4896 1818 
+C 4896 2893 4288 3162 3872 3162 
+C 3578 3162 3379 3085 3194 2944 
+C 3066 2848 2938 2720 2842 2541 
+L 2829 2541 
+C 2694 2906 2374 3162 1958 3162 
+C 1440 3162 1152 2886 979 2592 
+L 960 2592 
+L 934 3098 
+L 442 3098 
+C 454 2842 467 2586 467 2259 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-53" d="M 467 0 
+L 1030 0 
+L 1030 1651 
+C 1030 1741 1037 1837 1050 1914 
+C 1126 2336 1408 2630 1805 2630 
+C 1882 2630 1939 2630 1997 2618 
+L 1997 3149 
+C 1946 3155 1901 3162 1843 3162 
+C 1466 3162 1120 2899 979 2483 
+L 960 2483 
+L 934 3098 
+L 442 3098 
+C 461 2810 467 2496 467 2131 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-44" d="M 2579 531 
+C 2419 461 2208 384 1888 384 
+C 1274 384 813 826 813 1542 
+C 813 2182 1197 2714 1907 2714 
+C 2214 2714 2426 2637 2560 2566 
+L 2688 2995 
+C 2534 3078 2240 3162 1907 3162 
+C 896 3162 243 2464 243 1510 
+C 243 563 851 -70 1786 -70 
+C 2202 -70 2528 38 2675 109 
+L 2579 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-43" d="M 467 800 
+C 467 525 454 211 442 0 
+L 922 0 
+L 954 506 
+L 966 506 
+C 1203 102 1562 -70 2010 -70 
+C 2701 -70 3405 480 3405 1587 
+C 3405 2522 2867 3162 2093 3162 
+C 1594 3162 1235 2944 1037 2598 
+L 1024 2598 
+L 1024 4544 
+L 467 4544 
+L 467 800 
+z
+M 1024 1792 
+C 1024 1882 1037 1958 1056 2029 
+C 1171 2451 1530 2720 1907 2720 
+C 2515 2720 2835 2189 2835 1568 
+C 2835 858 2490 378 1894 378 
+C 1485 378 1152 646 1050 1037 
+C 1030 1101 1024 1171 1024 1242 
+L 1024 1792 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-56" d="M 3059 3098 
+L 2496 3098 
+L 2496 1203 
+C 2496 1094 2477 992 2445 915 
+C 2342 659 2080 397 1702 397 
+C 1197 397 1011 800 1011 1389 
+L 1011 3098 
+L 448 3098 
+L 448 1286 
+C 448 205 1030 -70 1517 -70 
+C 2067 -70 2400 256 2541 506 
+L 2554 506 
+L 2586 0 
+L 3085 0 
+C 3066 243 3059 525 3059 851 
+L 3059 3098 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-1"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(21.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(44.609375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(84.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(139.109375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(222.515625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(272.609375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(305.703125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(338.8125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-44" transform="translate(362.21875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(407.015625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-45" transform="translate(428.21875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(484.625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(508.03125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(547.625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(580.71875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(613.828125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-43" transform="translate(637.234375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-56" transform="translate(694.140625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(749.234375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(782.328125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(805.734375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4f" transform="translate(860.640625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="LineCollection_1">
+    <path d="M 283.611719 81.206056 
+L 283.611719 73.761608 
+" clip-path="url(#p7a90407d4f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #8c8c8c; stroke-width: 0.8"/>
+    <path d="M 297.73666 174.261661 
+L 297.73666 73.761608 
+" clip-path="url(#p7a90407d4f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #8c8c8c; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 189.44545 174.261661 
+L 283.611719 174.261661 
+L 283.611719 81.206056 
+L 189.44545 81.206056 
+z
+" clip-path="url(#p7a90407d4f)" style="fill: #ff7f0e; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 179.205127 174.261661 
+Q 244.531396 174.261661 308.06881 174.261661 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 303.66881 172.061661 
+L 308.06881 174.261661 
+L 303.66881 176.461661 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 203.57039 189.013649 
+Q 203.57039 129.132145 203.57039 71.039495 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 201.37039 75.439495 
+L 203.57039 71.039495 
+L 205.77039 75.439495 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <!-- x -->
+    <g transform="translate(309.593932 184.372773) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-59"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- n -->
+    <g transform="translate(198.937065 70.561048) rotate(-90) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-4f"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- $h$ -->
+    <g transform="translate(294.48666 191.456109) scale(0.13 -0.13)">
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(0 0.40625)"/>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 297.73666 75.62272 
+Q 290.67419 75.62272 284.506147 75.62272 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 286.906147 76.82272 
+L 284.506147 75.62272 
+L 286.906147 74.42272 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <!-- $\Delta x$ -->
+    <g transform="translate(285.32419 69.400496) scale(0.1 -0.1)">
+     <defs>
+      <path id="MinionPro-Subh-345" d="M 3750 0 
+L 3750 128 
+L 2093 4250 
+L 1965 4205 
+L 256 128 
+L 256 0 
+L 3750 0 
+z
+M 3123 269 
+L 595 269 
+L 1869 3475 
+L 3123 269 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-ItSubh-59" d="M 525 2080 
+C 749 2355 870 2438 928 2438 
+C 986 2438 1043 2362 1139 2022 
+L 1350 1344 
+C 986 787 659 365 461 365 
+C 397 365 346 390 314 429 
+C 282 467 256 493 224 493 
+C 122 493 -13 365 -13 211 
+C -13 45 109 -77 256 -77 
+C 550 -77 832 250 1402 1152 
+L 1600 499 
+C 1715 102 1843 -77 1997 -77 
+C 2208 -77 2496 147 2784 602 
+L 2707 698 
+C 2502 454 2342 333 2246 333 
+C 2144 333 2048 550 1926 947 
+L 1728 1606 
+C 1862 1805 2003 1971 2131 2125 
+C 2304 2342 2432 2458 2522 2458 
+C 2586 2458 2630 2426 2669 2374 
+C 2694 2342 2720 2323 2752 2323 
+C 2842 2323 2976 2445 2982 2592 
+C 2982 2714 2893 2842 2739 2842 
+C 2483 2842 2221 2586 1677 1786 
+L 1562 2144 
+C 1414 2605 1338 2842 1178 2842 
+C 986 2842 704 2566 442 2176 
+L 525 2080 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MinionPro-Subh-345" transform="translate(0 0.59375)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(62.099945 0.59375)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- C -->
+    <g transform="translate(165.775509 62.344935) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-24" d="M 3443 883 
+C 3245 800 2925 742 2624 742 
+C 1760 742 1248 1286 1248 2150 
+C 1248 3110 1850 3578 2618 3578 
+C 2970 3578 3245 3501 3437 3418 
+L 3642 4186 
+C 3469 4282 3085 4378 2579 4378 
+C 1274 4378 224 3565 224 2093 
+C 224 864 992 -70 2483 -70 
+C 3002 -70 3411 32 3584 115 
+L 3443 883 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-24"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- Shifted steady-state -->
+    <g transform="translate(200.51693 43.394935) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-49" d="M 467 0 
+L 1030 0 
+L 1030 1869 
+C 1030 1971 1037 2054 1069 2138 
+C 1178 2438 1459 2694 1824 2694 
+C 2355 2694 2541 2278 2541 1779 
+L 2541 0 
+L 3104 0 
+L 3104 1843 
+C 3104 2906 2438 3162 2022 3162 
+C 1811 3162 1613 3104 1446 3008 
+C 1274 2912 1133 2765 1043 2605 
+L 1030 2605 
+L 1030 4544 
+L 467 4544 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-47" d="M 1082 0 
+L 1082 2669 
+L 1830 2669 
+L 1830 3098 
+L 1082 3098 
+L 1082 3264 
+C 1082 3744 1203 4160 1683 4160 
+C 1850 4160 1958 4128 2042 4090 
+L 2118 4525 
+C 2010 4570 1843 4614 1638 4614 
+C 1376 4614 1094 4531 883 4326 
+C 627 4077 525 3680 525 3245 
+L 525 3098 
+L 96 3098 
+L 96 2669 
+L 525 2669 
+L 525 0 
+L 1082 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-34"/>
+     <use xlink:href="#MyriadPro-Regular-49" transform="translate(49.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(104.796875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-47" transform="translate(128.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(158.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(191 0)"/>
+     <use xlink:href="#MyriadPro-Regular-45" transform="translate(241.09375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(297.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(318.703125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(358.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(390.796875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-42" transform="translate(440.890625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-45" transform="translate(489.09375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-5a" transform="translate(545.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-e" transform="translate(592.1875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(622.890625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(662.484375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-42" transform="translate(695.578125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(743.375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(775.875 0)"/>
+    </g>
+    <!--  isometric distribution -->
+    <g transform="translate(195.557477 56.594935) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-1"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(21.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(44.609375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(84.203125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(139.109375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(222.515625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(272.609375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(305.703125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(338.8125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-44" transform="translate(362.21875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(407.015625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-45" transform="translate(428.21875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(484.625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-54" transform="translate(508.03125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(547.625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(580.71875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(613.828125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-43" transform="translate(637.234375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-56" transform="translate(694.140625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(749.234375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4a" transform="translate(782.328125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(805.734375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4f" transform="translate(860.640625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_9">
+    <path d="M 45.665193 348.884429 
+L 139.831463 348.884429 
+L 139.831463 255.828825 
+z
+" clip-path="url(#p1d3400b5db)" style="fill: #2ca02c; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 21.29993 348.884429 
+Q 86.626199 348.884429 150.163614 348.884429 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 145.763614 346.684429 
+L 150.163614 348.884429 
+L 145.763614 351.084429 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 45.665193 363.636418 
+Q 45.665193 303.754913 45.665193 245.662263 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 43.465193 250.062263 
+L 45.665193 245.662263 
+L 47.865193 250.062263 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <!-- x -->
+    <g transform="translate(151.688735 358.995541) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-59"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- F -->
+    <g transform="translate(41.031868 244.43616) rotate(-90) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-27" d="M 480 0 
+L 1043 0 
+L 1043 1952 
+L 2669 1952 
+L 2669 2413 
+L 1043 2413 
+L 1043 3846 
+L 2803 3846 
+L 2803 4314 
+L 480 4314 
+L 480 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-27"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- $F(x) \propto n_{SS}x$ -->
+    <g transform="translate(89.191967 332.2687) rotate(-45) scale(0.11 -0.11)">
+     <defs>
+      <path id="MinionPro-ItSubh-27" d="M 832 4154 
+L 800 4032 
+C 1306 3974 1325 3949 1210 3354 
+L 723 794 
+C 608 211 557 173 83 122 
+L 58 0 
+L 1709 0 
+L 1734 122 
+C 1165 173 1120 218 1222 794 
+L 1453 1997 
+L 2125 1997 
+C 2688 1997 2701 1946 2701 1478 
+L 2829 1478 
+L 3066 2662 
+L 2938 2662 
+C 2758 2246 2739 2202 2176 2202 
+L 1491 2202 
+L 1786 3738 
+C 1830 3949 1843 3981 2067 3981 
+L 2566 3981 
+C 3027 3981 3155 3923 3213 3731 
+C 3258 3590 3277 3405 3283 3194 
+L 3418 3206 
+C 3462 3565 3514 4038 3526 4154 
+L 832 4154 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-9" d="M 1818 -986 
+C 1171 -429 819 621 819 1722 
+C 819 2822 1171 3872 1818 4429 
+L 1728 4544 
+C 800 3898 397 2880 397 1734 
+L 397 1728 
+C 397 576 800 -442 1728 -1082 
+L 1818 -986 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-a" d="M 1677 1722 
+C 1677 2880 1280 3891 346 4544 
+L 256 4435 
+C 902 3885 1254 2829 1254 1728 
+C 1254 627 909 -422 256 -979 
+L 346 -1088 
+C 1280 -435 1677 576 1677 1722 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cmsy10-f" d="M 1466 -72 
+Q 947 -72 653 379 
+Q 359 831 359 1381 
+Q 359 1725 487 2059 
+Q 616 2394 872 2611 
+Q 1128 2828 1484 2828 
+Q 1891 2828 2234 2587 
+Q 2578 2347 2822 1966 
+L 2963 1753 
+Q 3200 2222 3562 2525 
+Q 3925 2828 4397 2828 
+Q 4519 2828 4616 2803 
+L 4622 2606 
+Q 4534 2625 4453 2625 
+Q 4144 2625 3889 2465 
+Q 3634 2306 3440 2051 
+Q 3247 1797 3122 1503 
+L 3419 1050 
+Q 3563 822 3709 644 
+Q 3856 466 4048 342 
+Q 4241 219 4469 219 
+Q 4516 219 4622 231 
+L 4622 -38 
+Q 4469 -72 4378 -72 
+Q 3978 -72 3628 173 
+Q 3278 419 3041 794 
+L 2900 1006 
+Q 2747 706 2539 464 
+Q 2331 222 2057 75 
+Q 1784 -72 1466 -72 
+z
+M 1409 134 
+Q 1859 134 2196 457 
+Q 2534 781 2741 1253 
+L 2444 1709 
+Q 2219 2075 1967 2308 
+Q 1716 2541 1394 2541 
+Q 1113 2541 917 2364 
+Q 722 2188 623 1917 
+Q 525 1647 525 1375 
+Q 525 1097 620 808 
+Q 716 519 916 326 
+Q 1116 134 1409 134 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MinionPro-ItSubh-27"/>
+     <use xlink:href="#MinionPro-Subh-9" transform="translate(51.199951 0)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(83.699921 0)"/>
+     <use xlink:href="#MinionPro-Subh-a" transform="translate(128.399872 0)"/>
+     <use xlink:href="#Cmsy10-f" transform="translate(176.139825 0)"/>
+     <use xlink:href="#MinionPro-ItSubh-4f" transform="translate(269.065356 0)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(320.365314 -13.321875) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(352.285286 -13.321875) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(386.425571 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- $h$ -->
+    <g transform="translate(136.581463 366.078878) scale(0.13 -0.13)">
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(0 0.40625)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- B -->
+    <g transform="translate(7.770625 236.967704) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-23" d="M 422 19 
+C 640 -13 998 -45 1478 -45 
+C 2336 -45 2861 96 3174 346 
+C 3443 563 3622 870 3622 1267 
+C 3622 1818 3258 2195 2765 2323 
+L 2765 2336 
+C 3251 2522 3475 2874 3475 3251 
+C 3475 3648 3264 3942 2963 4102 
+C 2643 4288 2278 4346 1683 4346 
+C 1190 4346 678 4301 422 4256 
+L 422 19 
+z
+M 1389 3610 
+C 1466 3622 1587 3635 1805 3635 
+C 2246 3635 2496 3462 2496 3136 
+C 2496 2816 2227 2605 1709 2605 
+L 1389 2605 
+L 1389 3610 
+z
+M 1389 1907 
+L 1722 1907 
+C 2208 1907 2598 1734 2598 1306 
+C 2598 851 2208 678 1766 678 
+C 1600 678 1485 678 1389 691 
+L 1389 1907 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-23"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- Net force -->
+    <g transform="translate(67.195015 210.147704) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-2f" d="M 1011 0 
+L 1011 1843 
+C 1011 2560 1005 3078 973 3622 
+L 992 3629 
+C 1203 3162 1491 2669 1792 2189 
+L 3162 0 
+L 3725 0 
+L 3725 4314 
+L 3200 4314 
+L 3200 2509 
+C 3200 1837 3213 1312 3264 736 
+L 3245 730 
+C 3046 1171 2790 1626 2477 2131 
+L 1101 4314 
+L 486 4314 
+L 486 0 
+L 1011 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-2f"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(65.796875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(115.890625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(148.984375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-47" transform="translate(170.1875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(198.09375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(253 0)"/>
+     <use xlink:href="#MyriadPro-Regular-44" transform="translate(284.703125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(328.90625 0)"/>
+    </g>
+    <!-- $\propto \frac{1}{2}n_{SS}h^2$ -->
+    <g transform="translate(68.075015 225.217704) scale(0.11 -0.11)">
+     <defs>
+      <path id="MinionPro-Subh-13" d="M 2624 851 
+C 2426 467 2336 448 1990 448 
+L 749 448 
+L 1664 1434 
+C 2266 2080 2515 2445 2515 3002 
+C 2515 3667 2010 4064 1459 4064 
+C 1101 4064 806 3904 614 3693 
+L 256 3174 
+L 365 3078 
+C 531 3322 781 3661 1229 3661 
+C 1715 3661 1997 3334 1997 2790 
+C 1997 2234 1594 1690 1203 1216 
+C 896 851 538 480 179 115 
+L 179 0 
+L 2534 0 
+C 2605 288 2669 576 2752 806 
+L 2624 851 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cmsy10-f" transform="translate(15.239984 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-12" transform="translate(114.415515 47.55) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-13" transform="translate(114.415515 -33.269375) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-4f" transform="translate(153.495479 0.923438)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(204.795436 -12.398438) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(236.715408 -12.398438) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(270.855693 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-13" transform="translate(327.588411 32.007812) scale(0.7)"/>
+     <path d="M 114.415515 22.095313 
+L 114.415515 28.345313 
+L 147.245479 28.345313 
+L 147.245479 22.095313 
+L 114.415515 22.095313 
+z
+"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="LineCollection_2">
+    <path d="M 283.611719 269.787166 
+L 283.611719 248.384376 
+" clip-path="url(#pd3b80519d1)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #8c8c8c; stroke-width: 0.8"/>
+    <path d="M 297.73666 348.884429 
+L 297.73666 248.384376 
+" clip-path="url(#pd3b80519d1)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #8c8c8c; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 203.57039 348.884429 
+L 283.611719 348.884429 
+L 283.611719 269.787166 
+z
+" clip-path="url(#pd3b80519d1)" style="fill: #2ca02c; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 203.57039 348.884429 
+L 189.44545 348.884429 
+L 189.44545 362.84277 
+z
+" clip-path="url(#pd3b80519d1)" style="fill: #2ca02c; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 179.205127 348.884429 
+Q 244.531396 348.884429 308.06881 348.884429 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 303.66881 346.684429 
+L 308.06881 348.884429 
+L 303.66881 351.084429 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 203.57039 363.636418 
+Q 203.57039 303.754913 203.57039 245.662263 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 201.37039 250.062263 
+L 203.57039 245.662263 
+L 205.77039 250.062263 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <!-- x -->
+    <g transform="translate(309.593932 358.995541) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-59"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- F -->
+    <g transform="translate(198.937065 244.43616) rotate(-90) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-27"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- $h$ -->
+    <g transform="translate(294.48666 366.078878) scale(0.13 -0.13)">
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(0 0.40625)"/>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 297.73666 250.245489 
+Q 290.67419 250.245489 284.506147 250.245489 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 286.906147 251.445489 
+L 284.506147 250.245489 
+L 286.906147 249.045489 
+" style="fill: none; stroke: #8c8c8c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <!-- $\Delta x$ -->
+    <g transform="translate(285.32419 244.023264) scale(0.1 -0.1)">
+     <use xlink:href="#MinionPro-Subh-345" transform="translate(0 0.59375)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(62.099945 0.59375)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- D -->
+    <g transform="translate(164.665197 236.967704) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-25" d="M 422 19 
+C 659 -13 1024 -45 1530 -45 
+C 2374 -45 3072 134 3526 512 
+C 3936 864 4237 1434 4237 2259 
+C 4237 3021 3955 3552 3507 3885 
+C 3098 4192 2560 4346 1734 4346 
+C 1248 4346 781 4307 422 4250 
+L 422 19 
+z
+M 1395 3558 
+C 1478 3578 1626 3597 1837 3597 
+C 2682 3597 3206 3123 3206 2227 
+C 3206 1197 2624 710 1734 717 
+C 1619 717 1478 717 1395 736 
+L 1395 3558 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-25"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- Net force -->
+    <g transform="translate(225.100212 210.147704) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-2f"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(65.796875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-55" transform="translate(115.890625 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(148.984375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-47" transform="translate(170.1875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-50" transform="translate(198.09375 0)"/>
+     <use xlink:href="#MyriadPro-Regular-53" transform="translate(253 0)"/>
+     <use xlink:href="#MyriadPro-Regular-44" transform="translate(284.703125 0)"/>
+     <use xlink:href="#MyriadPro-Regular-46" transform="translate(328.90625 0)"/>
+    </g>
+    <!-- $\propto \frac{1}{2}n_{SS}\left[(h+\Delta x)^2-(\Delta x)^2\right]$ -->
+    <g transform="translate(192.265212 225.217704) scale(0.11 -0.11)">
+     <defs>
+      <path id="MinionPro-Subh-3c" d="M 1792 -1043 
+L 1792 -915 
+C 1114 -858 1101 -813 1101 -314 
+L 1101 3763 
+C 1101 4269 1114 4314 1792 4371 
+L 1792 4499 
+L 749 4499 
+L 749 -1043 
+L 1792 -1043 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-a6" d="M 3213 1414 
+L 3213 1696 
+L 301 1696 
+L 301 1414 
+L 3213 1414 
+z
+" transform="scale(0.015625)"/>
+      <path id="MinionPro-Subh-3e" d="M 1331 -1043 
+L 1331 4499 
+L 288 4499 
+L 288 4371 
+C 960 4314 979 4269 979 3763 
+L 979 -301 
+C 979 -800 960 -851 288 -915 
+L 288 -1043 
+L 1331 -1043 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cmsy10-f" transform="translate(15.239984 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-12" transform="translate(114.415515 47.55) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-13" transform="translate(114.415515 -33.269375) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-4f" transform="translate(153.495479 0.923438)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(204.795436 -12.398438) scale(0.7)"/>
+     <use xlink:href="#MinionPro-ItSubh-34" transform="translate(236.715408 -12.398438) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-3c" transform="translate(270.855693 1.345313) scale(1.068603)"/>
+     <use xlink:href="#MinionPro-Subh-9" transform="translate(305.585017 0.923438)"/>
+     <use xlink:href="#MinionPro-ItSubh-49" transform="translate(338.084987 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-c" transform="translate(402.624928 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-345" transform="translate(472.664854 0.923438)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(534.764799 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-a" transform="translate(579.464751 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-13" transform="translate(612.74183 32.007812) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-a6" transform="translate(663.03209 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-9" transform="translate(733.072016 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-345" transform="translate(765.571985 0.923438)"/>
+     <use xlink:href="#MinionPro-ItSubh-59" transform="translate(827.671931 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-a" transform="translate(872.371882 0.923438)"/>
+     <use xlink:href="#MinionPro-Subh-13" transform="translate(905.648961 32.007812) scale(0.7)"/>
+     <use xlink:href="#MinionPro-Subh-3e" transform="translate(940.699237 1.345313) scale(1.068603)"/>
+     <path d="M 114.415515 22.095313 
+L 114.415515 28.345313 
+L 147.245479 28.345313 
+L 147.245479 22.095313 
+L 114.415515 22.095313 
+z
+"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="text_25">
+    <!-- Before release -->
+    <g transform="translate(53.164858 20.372228) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-46" d="M 3155 1254 
+C 3168 1325 3187 1472 3187 1638 
+C 3187 2413 2803 3200 1792 3200 
+C 704 3200 211 2323 211 1530 
+C 211 550 819 -64 1882 -64 
+C 2304 -64 2694 0 3014 134 
+L 2886 794 
+C 2624 704 2355 659 2022 659 
+C 1568 659 1165 851 1139 1254 
+L 3155 1254 
+z
+M 1133 1920 
+C 1158 2176 1325 2554 1734 2554 
+C 2182 2554 2285 2157 2285 1920 
+L 1133 1920 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-47" d="M 1478 0 
+L 1478 2413 
+L 2099 2413 
+L 2099 3130 
+L 1472 3130 
+L 1472 3290 
+C 1472 3597 1606 3846 1926 3846 
+C 2054 3846 2157 3827 2240 3802 
+L 2278 4550 
+C 2144 4582 1978 4614 1766 4614 
+C 1478 4614 1146 4531 896 4301 
+C 621 4045 506 3629 506 3251 
+L 506 3130 
+L 90 3130 
+L 90 2413 
+L 506 2413 
+L 506 0 
+L 1478 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-50" d="M 1888 3206 
+C 877 3206 211 2560 211 1542 
+C 211 531 915 -70 1830 -70 
+C 2669 -70 3482 454 3482 1600 
+C 3482 2547 2842 3206 1888 3206 
+z
+M 1856 2509 
+C 2298 2509 2477 2035 2477 1574 
+C 2477 1005 2240 627 1856 627 
+C 1440 627 1216 1030 1216 1568 
+C 1216 2029 1395 2509 1856 2509 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-53" d="M 390 0 
+L 1363 0 
+L 1363 1587 
+C 1363 1664 1370 1741 1382 1805 
+C 1446 2106 1690 2298 2048 2298 
+C 2157 2298 2234 2285 2310 2272 
+L 2310 3187 
+C 2240 3200 2195 3206 2106 3206 
+C 1798 3206 1421 3014 1261 2554 
+L 1235 2554 
+L 1197 3130 
+L 365 3130 
+C 384 2861 390 2560 390 2099 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-1" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4d" d="M 390 0 
+L 1363 0 
+L 1363 4544 
+L 390 4544 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-42" d="M 2995 1850 
+C 2995 2592 2669 3206 1626 3206 
+C 1056 3206 627 3046 410 2925 
+L 589 2298 
+C 794 2426 1133 2534 1453 2534 
+C 1933 2534 2022 2298 2022 2125 
+L 2022 2086 
+C 915 2086 186 1702 186 890 
+C 186 390 563 -70 1197 -70 
+C 1568 -70 1888 64 2093 314 
+L 2112 314 
+L 2170 0 
+L 3046 0 
+C 3008 173 2995 461 2995 755 
+L 2995 1850 
+z
+M 2054 1139 
+C 2054 1082 2048 1024 2035 973 
+C 1971 774 1766 614 1530 614 
+C 1312 614 1146 736 1146 986 
+C 1146 1357 1542 1478 2054 1478 
+L 2054 1139 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-54" d="M 211 154 
+C 448 26 813 -70 1222 -70 
+C 2118 -70 2573 358 2573 947 
+C 2566 1402 2323 1709 1728 1914 
+C 1344 2048 1222 2125 1222 2278 
+C 1222 2432 1357 2528 1594 2528 
+C 1856 2528 2131 2426 2272 2349 
+L 2438 3021 
+C 2246 3117 1926 3206 1562 3206 
+C 787 3206 288 2765 288 2176 
+C 282 1805 531 1453 1184 1235 
+C 1542 1114 1638 1037 1638 870 
+C 1638 710 1517 614 1222 614 
+C 934 614 563 736 384 845 
+L 211 154 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-23"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(61 0)"/>
+     <use xlink:href="#MyriadPro-Bold-47" transform="translate(113.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-50" transform="translate(146.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(204.59375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(241.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-1" transform="translate(294.59375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(314.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(352 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4d" transform="translate(404.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(432.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(485.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(537.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(581.296875 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="text_26">
+    <!-- After release -->
+    <g transform="translate(214.793727 20.372228) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-55" d="M 525 3712 
+L 525 3130 
+L 109 3130 
+L 109 2413 
+L 525 2413 
+L 525 1133 
+C 525 691 614 390 794 205 
+C 954 45 1216 -64 1530 -64 
+C 1798 -64 2035 -26 2157 19 
+L 2150 755 
+C 2061 736 1997 730 1862 730 
+C 1574 730 1478 902 1478 1280 
+L 1478 2413 
+L 2176 2413 
+L 2176 3130 
+L 1478 3130 
+L 1478 3974 
+L 525 3712 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-22"/>
+     <use xlink:href="#MyriadPro-Bold-47" transform="translate(64.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-55" transform="translate(99.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(136.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(188.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-1" transform="translate(226.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(247.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(284.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4d" transform="translate(337.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(364.59375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(417.390625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(470.1875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(513.59375 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd0daad52a9">
+   <rect x="17.415313" y="62.594935" width="141.249404" height="130.277846"/>
+  </clipPath>
+  <clipPath id="p7a90407d4f">
+   <rect x="175.320509" y="62.594935" width="141.249404" height="130.277846"/>
+  </clipPath>
+  <clipPath id="p1d3400b5db">
+   <rect x="17.415313" y="237.217704" width="141.249404" height="130.277846"/>
+  </clipPath>
+  <clipPath id="pd3b80519d1">
+   <rect x="175.320509" y="237.217704" width="141.249404" height="130.277846"/>
+  </clipPath>
+ </defs>
+</svg>

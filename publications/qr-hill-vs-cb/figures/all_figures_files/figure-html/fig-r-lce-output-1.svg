@@ -1,0 +1,2096 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="472.7204pt" height="357.060937pt" viewBox="0 0 472.7204 357.060937" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T15:27:36.355685</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 357.060937 
+L 472.7204 357.060937 
+L 472.7204 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M -1 23.771909 
+L 71.484877 23.771909 
+L 71.484877 42.34718 
+L 473.7204 42.34718 
+L 473.7204 42.34718 
+" clip-path="url(#p2e6efad93b)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 44.699511 42.34718 
+L 44.699511 23.771909 
+" style="fill: none; stroke: #000000; stroke-width: 0.8"/>
+   </g>
+   <g id="text_1">
+    <!-- 0.2 mm -->
+    <g transform="translate(7.2 35.809544) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Regular-11" d="M 1683 4230 
+C 838 4230 230 3469 230 2067 
+C 243 691 800 -70 1613 -70 
+C 2528 -70 3059 710 3059 2125 
+C 3059 3450 2554 4230 1683 4230 
+z
+M 1645 3795 
+C 2234 3795 2490 3123 2490 2099 
+C 2490 1037 2214 365 1645 365 
+C 1133 365 800 979 800 2061 
+C 800 3194 1158 3795 1645 3795 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-f" d="M 704 -70 
+C 941 -70 1094 102 1094 333 
+C 1094 570 941 736 717 736 
+C 493 736 333 563 333 333 
+C 333 102 486 -70 704 -70 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-13" d="M 2944 0 
+L 2944 467 
+L 1082 467 
+L 1082 480 
+L 1408 787 
+C 2285 1632 2842 2253 2842 3021 
+C 2842 3616 2464 4230 1568 4230 
+C 1094 4230 678 4045 397 3808 
+L 576 3411 
+C 768 3571 1082 3763 1459 3763 
+C 2080 3763 2278 3373 2278 2950 
+C 2278 2323 1792 1786 730 774 
+L 288 346 
+L 288 0 
+L 2944 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-1" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Regular-4e" d="M 467 0 
+L 1018 0 
+L 1018 1862 
+C 1018 1958 1030 2061 1062 2138 
+C 1152 2419 1414 2701 1760 2701 
+C 2189 2701 2406 2349 2406 1856 
+L 2406 0 
+L 2957 0 
+L 2957 1914 
+C 2957 2016 2976 2112 3002 2195 
+C 3104 2464 3347 2701 3674 2701 
+C 4122 2701 4346 2349 4346 1747 
+L 4346 0 
+L 4896 0 
+L 4896 1818 
+C 4896 2893 4288 3162 3872 3162 
+C 3578 3162 3379 3085 3194 2944 
+C 3066 2848 2938 2720 2842 2541 
+L 2829 2541 
+C 2694 2906 2374 3162 1958 3162 
+C 1440 3162 1152 2886 979 2592 
+L 960 2592 
+L 934 3098 
+L 442 3098 
+C 454 2842 467 2586 467 2259 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Regular-11"/>
+     <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-13" transform="translate(72 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(123.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(144.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(227.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- Instantaneous quick-release -->
+    <g transform="translate(69.461962 15.45) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-2a" d="M 429 4314 
+L 429 0 
+L 1402 0 
+L 1402 4314 
+L 429 4314 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4f" d="M 390 0 
+L 1363 0 
+L 1363 1805 
+C 1363 1894 1370 1984 1395 2048 
+C 1466 2227 1626 2413 1894 2413 
+C 2246 2413 2387 2138 2387 1734 
+L 2387 0 
+L 3360 0 
+L 3360 1850 
+C 3360 2771 2880 3200 2240 3200 
+C 1715 3200 1402 2899 1274 2694 
+L 1254 2694 
+L 1210 3130 
+L 365 3130 
+C 378 2848 390 2522 390 2131 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-54" d="M 211 154 
+C 448 26 813 -70 1222 -70 
+C 2118 -70 2573 358 2573 947 
+C 2566 1402 2323 1709 1728 1914 
+C 1344 2048 1222 2125 1222 2278 
+C 1222 2432 1357 2528 1594 2528 
+C 1856 2528 2131 2426 2272 2349 
+L 2438 3021 
+C 2246 3117 1926 3206 1562 3206 
+C 787 3206 288 2765 288 2176 
+C 282 1805 531 1453 1184 1235 
+C 1542 1114 1638 1037 1638 870 
+C 1638 710 1517 614 1222 614 
+C 934 614 563 736 384 845 
+L 211 154 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-55" d="M 525 3712 
+L 525 3130 
+L 109 3130 
+L 109 2413 
+L 525 2413 
+L 525 1133 
+C 525 691 614 390 794 205 
+C 954 45 1216 -64 1530 -64 
+C 1798 -64 2035 -26 2157 19 
+L 2150 755 
+C 2061 736 1997 730 1862 730 
+C 1574 730 1478 902 1478 1280 
+L 1478 2413 
+L 2176 2413 
+L 2176 3130 
+L 1478 3130 
+L 1478 3974 
+L 525 3712 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-42" d="M 2995 1850 
+C 2995 2592 2669 3206 1626 3206 
+C 1056 3206 627 3046 410 2925 
+L 589 2298 
+C 794 2426 1133 2534 1453 2534 
+C 1933 2534 2022 2298 2022 2125 
+L 2022 2086 
+C 915 2086 186 1702 186 890 
+C 186 390 563 -70 1197 -70 
+C 1568 -70 1888 64 2093 314 
+L 2112 314 
+L 2170 0 
+L 3046 0 
+C 3008 173 2995 461 2995 755 
+L 2995 1850 
+z
+M 2054 1139 
+C 2054 1082 2048 1024 2035 973 
+C 1971 774 1766 614 1530 614 
+C 1312 614 1146 736 1146 986 
+C 1146 1357 1542 1478 2054 1478 
+L 2054 1139 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-46" d="M 3155 1254 
+C 3168 1325 3187 1472 3187 1638 
+C 3187 2413 2803 3200 1792 3200 
+C 704 3200 211 2323 211 1530 
+C 211 550 819 -64 1882 -64 
+C 2304 -64 2694 0 3014 134 
+L 2886 794 
+C 2624 704 2355 659 2022 659 
+C 1568 659 1165 851 1139 1254 
+L 3155 1254 
+z
+M 1133 1920 
+C 1158 2176 1325 2554 1734 2554 
+C 2182 2554 2285 2157 2285 1920 
+L 1133 1920 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-50" d="M 1888 3206 
+C 877 3206 211 2560 211 1542 
+C 211 531 915 -70 1830 -70 
+C 2669 -70 3482 454 3482 1600 
+C 3482 2547 2842 3206 1888 3206 
+z
+M 1856 2509 
+C 2298 2509 2477 2035 2477 1574 
+C 2477 1005 2240 627 1856 627 
+C 1440 627 1216 1030 1216 1568 
+C 1216 2029 1395 2509 1856 2509 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-56" d="M 3341 3130 
+L 2368 3130 
+L 2368 1267 
+C 2368 1184 2355 1114 2330 1056 
+C 2272 902 2112 717 1843 717 
+C 1498 717 1350 992 1350 1446 
+L 1350 3130 
+L 378 3130 
+L 378 1293 
+C 378 326 838 -70 1478 -70 
+C 2042 -70 2336 250 2458 442 
+L 2477 442 
+L 2522 0 
+L 3366 0 
+C 3354 262 3341 595 3341 1005 
+L 3341 3130 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-1" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-52" d="M 2451 -1267 
+L 3424 -1267 
+L 3424 2189 
+C 3424 2515 3437 2822 3443 3130 
+L 2509 3130 
+L 2483 2758 
+L 2470 2765 
+C 2291 3059 1997 3206 1594 3206 
+C 922 3206 211 2650 211 1523 
+C 211 531 826 -70 1504 -70 
+C 1926 -70 2240 96 2438 397 
+L 2451 397 
+L 2451 -1267 
+z
+M 2451 1350 
+C 2451 1286 2445 1203 2426 1139 
+C 2362 883 2138 698 1862 698 
+C 1453 698 1197 1043 1197 1562 
+C 1197 2067 1427 2445 1869 2445 
+C 2170 2445 2381 2227 2432 1978 
+C 2445 1926 2451 1875 2451 1818 
+L 2451 1350 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4a" d="M 1363 0 
+L 1363 3130 
+L 390 3130 
+L 390 0 
+L 1363 0 
+z
+M 883 4486 
+C 570 4486 365 4275 365 4000 
+C 365 3731 563 3514 870 3514 
+C 1197 3514 1395 3731 1395 4000 
+C 1389 4275 1197 4486 883 4486 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-44" d="M 2624 800 
+C 2477 736 2298 698 2067 698 
+C 1594 698 1210 1005 1210 1574 
+C 1203 2086 1536 2451 2048 2451 
+C 2304 2451 2477 2406 2592 2355 
+L 2746 3078 
+C 2541 3155 2259 3200 2003 3200 
+C 838 3200 211 2451 211 1536 
+C 211 557 858 -64 1869 -64 
+C 2240 -64 2566 0 2739 83 
+L 2624 800 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4c" d="M 1363 4544 
+L 390 4544 
+L 390 0 
+L 1363 0 
+L 1363 979 
+L 1606 1286 
+L 2368 0 
+L 3565 0 
+L 2285 1862 
+L 3405 3130 
+L 2234 3130 
+L 1600 2189 
+C 1523 2074 1446 1946 1376 1811 
+L 1363 1811 
+L 1363 4544 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-e" d="M 192 2003 
+L 192 1357 
+L 1869 1357 
+L 1869 2003 
+L 192 2003 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-53" d="M 390 0 
+L 1363 0 
+L 1363 1587 
+C 1363 1664 1370 1741 1382 1805 
+C 1446 2106 1690 2298 2048 2298 
+C 2157 2298 2234 2285 2310 2272 
+L 2310 3187 
+C 2240 3200 2195 3206 2106 3206 
+C 1798 3206 1421 3014 1261 2554 
+L 1235 2554 
+L 1197 3130 
+L 365 3130 
+C 384 2861 390 2560 390 2099 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4d" d="M 390 0 
+L 1363 0 
+L 1363 4544 
+L 390 4544 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-2a"/>
+     <use xlink:href="#MyriadPro-Bold-4f" transform="translate(28.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(87.390625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-55" transform="translate(130.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(167.5 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4f" transform="translate(220.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-55" transform="translate(278.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(315 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4f" transform="translate(367.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(426.390625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-50" transform="translate(479.1875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-56" transform="translate(536.890625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(595.1875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-1" transform="translate(638.59375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-52" transform="translate(658.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-56" transform="translate(718.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4a" transform="translate(776.59375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-44" transform="translate(804 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4c" transform="translate(849.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-e" transform="translate(902.796875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(935 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(972.203125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4d" transform="translate(1025 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(1052.5 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(1105.296875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(1158.09375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(1201.5 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_3">
+    <path d="M -1 23.771909 
+L 303.764782 23.771909 
+L 437.691608 42.34718 
+L 473.7204 42.34718 
+L 473.7204 42.34718 
+" clip-path="url(#p335be10d87)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 276.979416 42.34718 
+L 276.979416 23.771909 
+" style="fill: none; stroke: #000000; stroke-width: 0.8"/>
+   </g>
+   <g id="text_3">
+    <!-- 0.2 mm -->
+    <g transform="translate(239.479905 35.809544) scale(0.11 -0.11)">
+     <use xlink:href="#MyriadPro-Regular-11"/>
+     <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-13" transform="translate(72 0)"/>
+     <use xlink:href="#MyriadPro-Regular-1" transform="translate(123.296875 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(144.5 0)"/>
+     <use xlink:href="#MyriadPro-Regular-4e" transform="translate(227.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- 10-ms quick-release -->
+    <g transform="translate(321.871007 15.45) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-12" d="M 1510 0 
+L 2451 0 
+L 2451 4160 
+L 1651 4160 
+L 544 3648 
+L 704 2918 
+L 1498 3296 
+L 1510 3296 
+L 1510 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-11" d="M 1792 4230 
+C 717 4230 211 3283 211 2074 
+C 218 896 691 -70 1766 -70 
+C 2822 -70 3341 819 3341 2099 
+C 3341 3238 2899 4230 1792 4230 
+z
+M 1779 3494 
+C 2170 3494 2368 3008 2368 2086 
+C 2368 1139 2163 666 1786 666 
+C 1414 666 1184 1120 1184 2074 
+C 1184 3046 1427 3494 1779 3494 
+z
+" transform="scale(0.015625)"/>
+      <path id="MyriadPro-Bold-4e" d="M 390 0 
+L 1338 0 
+L 1338 1824 
+C 1338 1907 1344 1997 1376 2074 
+C 1434 2227 1581 2419 1830 2419 
+C 2144 2419 2285 2150 2285 1760 
+L 2285 0 
+L 3232 0 
+L 3232 1830 
+C 3232 1914 3245 2010 3264 2080 
+C 3334 2266 3488 2419 3718 2419 
+C 4032 2419 4179 2157 4179 1702 
+L 4179 0 
+L 5126 0 
+L 5126 1843 
+C 5126 2784 4672 3206 4070 3206 
+C 3840 3206 3648 3149 3475 3053 
+C 3322 2963 3187 2835 3066 2669 
+L 3053 2669 
+C 2918 2995 2605 3206 2195 3206 
+C 1664 3206 1382 2912 1248 2707 
+L 1229 2707 
+L 1190 3130 
+L 365 3130 
+C 378 2848 390 2522 390 2131 
+L 390 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-12"/>
+     <use xlink:href="#MyriadPro-Bold-11" transform="translate(55.5 0)"/>
+     <use xlink:href="#MyriadPro-Bold-e" transform="translate(111 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4e" transform="translate(143.203125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(229.203125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-1" transform="translate(272.609375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-52" transform="translate(292.8125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-56" transform="translate(352.3125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4a" transform="translate(410.609375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-44" transform="translate(438.015625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4c" transform="translate(483.109375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-e" transform="translate(536.8125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-53" transform="translate(569.015625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(606.21875 0)"/>
+     <use xlink:href="#MyriadPro-Bold-4d" transform="translate(659.015625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(686.515625 0)"/>
+     <use xlink:href="#MyriadPro-Bold-42" transform="translate(739.3125 0)"/>
+     <use xlink:href="#MyriadPro-Bold-54" transform="translate(792.109375 0)"/>
+     <use xlink:href="#MyriadPro-Bold-46" transform="translate(835.515625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_2">
+    <path d="M 44.699511 175.265013 
+L 232.197068 175.265013 
+L 232.197068 59.169569 
+L 44.699511 59.169569 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_5">
+      <path d="M 71.484877 175.265013 
+L 71.484877 59.169569 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_5">
+      <!-- 0.000 -->
+      <g transform="translate(59.060892 187.015013) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_7">
+      <path d="M 138.44829 175.265013 
+L 138.44829 59.169569 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_6">
+      <!-- 0.005 -->
+      <g transform="translate(126.024305 187.015013) scale(0.11 -0.11)">
+       <defs>
+        <path id="MyriadPro-Regular-16" d="M 2771 4160 
+L 781 4160 
+L 512 2163 
+C 666 2182 851 2202 1094 2202 
+C 1920 2202 2285 1824 2285 1286 
+C 2291 730 1830 384 1306 384 
+C 922 384 582 512 410 614 
+L 269 186 
+C 474 58 851 -70 1306 -70 
+C 2208 -70 2854 538 2854 1350 
+C 2854 1869 2586 2234 2259 2413 
+C 2003 2573 1690 2637 1363 2637 
+C 1210 2637 1120 2630 1024 2618 
+L 1184 3686 
+L 2771 3686 
+L 2771 4160 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-16" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_9">
+      <path d="M 205.411703 175.265013 
+L 205.411703 59.169569 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_7">
+      <!-- 0.010 -->
+      <g transform="translate(192.987718 187.015013) scale(0.11 -0.11)">
+       <defs>
+        <path id="MyriadPro-Regular-12" d="M 1510 0 
+L 2054 0 
+L 2054 4160 
+L 1574 4160 
+L 666 3674 
+L 774 3245 
+L 1498 3635 
+L 1510 3635 
+L 1510 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-12" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_11">
+      <path d="M 104.966583 175.265013 
+L 104.966583 59.169569 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_12"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <path d="M 171.929996 175.265013 
+L 171.929996 59.169569 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_14"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 44.699511 163.655469 
+L 232.197068 163.655469 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <!-- −80 -->
+      <g transform="translate(23.358886 167.780469) scale(0.11 -0.11)">
+       <defs>
+        <path id="MyriadPro-Regular-a6" d="M 256 1901 
+L 256 1517 
+L 3558 1517 
+L 3558 1901 
+L 256 1901 
+z
+" transform="scale(0.015625)"/>
+        <path id="MyriadPro-Regular-19" d="M 1062 2170 
+C 550 1952 237 1574 237 1050 
+C 237 442 762 -70 1632 -70 
+C 2426 -70 3046 410 3046 1139 
+C 3046 1638 2726 2010 2208 2214 
+L 2208 2234 
+C 2720 2470 2899 2854 2899 3206 
+C 2899 3731 2490 4230 1683 4230 
+C 947 4230 390 3782 390 3123 
+C 390 2765 589 2406 1056 2189 
+L 1062 2170 
+z
+M 1645 339 
+C 1114 339 794 710 813 1126 
+C 813 1523 1075 1850 1562 1990 
+C 2125 1830 2477 1581 2477 1082 
+C 2477 653 2150 339 1645 339 
+z
+M 1651 3827 
+C 2157 3827 2355 3482 2355 3149 
+C 2355 2771 2080 2515 1722 2394 
+C 1242 2522 922 2746 928 3162 
+C 928 3520 1184 3827 1651 3827 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#MyriadPro-Regular-a6"/>
+       <use xlink:href="#MyriadPro-Regular-19" transform="translate(59.59375 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(110.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 44.699511 117.217291 
+L 232.197068 117.217291 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_9">
+      <!-- −40 -->
+      <g transform="translate(23.358886 121.342291) scale(0.11 -0.11)">
+       <defs>
+        <path id="MyriadPro-Regular-15" d="M 2560 0 
+L 2560 1139 
+L 3142 1139 
+L 3142 1574 
+L 2560 1574 
+L 2560 4160 
+L 1952 4160 
+L 96 1504 
+L 96 1139 
+L 2029 1139 
+L 2029 0 
+L 2560 0 
+z
+M 666 1574 
+L 666 1587 
+L 1683 3002 
+C 1798 3194 1901 3373 2029 3616 
+L 2048 3616 
+C 2035 3398 2029 3181 2029 2963 
+L 2029 1574 
+L 666 1574 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#MyriadPro-Regular-a6"/>
+       <use xlink:href="#MyriadPro-Regular-15" transform="translate(59.59375 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(110.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 44.699511 70.779113 
+L 232.197068 70.779113 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_10">
+      <!-- 0 -->
+      <g transform="translate(35.556855 74.904113) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 44.699511 140.43638 
+L 232.197068 140.43638 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 44.699511 93.998202 
+L 232.197068 93.998202 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_24"/>
+    </g>
+    <g id="text_11">
+     <!-- $\Delta$ CE length [$\mu$m] -->
+     <g transform="translate(15.45 155.497291) rotate(-90) scale(0.11 -0.11)">
+      <defs>
+       <path id="MinionPro-Subh-345" d="M 3750 0 
+L 3750 128 
+L 2093 4250 
+L 1965 4205 
+L 256 128 
+L 256 0 
+L 3750 0 
+z
+M 3123 269 
+L 595 269 
+L 1869 3475 
+L 3123 269 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-24" d="M 3386 582 
+C 3162 474 2816 403 2470 403 
+C 1427 403 819 1075 819 2138 
+C 819 3270 1491 3917 2502 3917 
+C 2861 3917 3162 3840 3366 3738 
+L 3507 4192 
+C 3360 4269 3014 4384 2483 4384 
+C 1146 4384 230 3475 230 2118 
+C 230 698 1139 -70 2355 -70 
+C 2880 -70 3296 32 3494 134 
+L 3386 582 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-26" d="M 2714 2483 
+L 1043 2483 
+L 1043 3846 
+L 2816 3846 
+L 2816 4314 
+L 480 4314 
+L 480 0 
+L 2912 0 
+L 2912 467 
+L 1043 467 
+L 1043 2022 
+L 2714 2022 
+L 2714 2483 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-4d" d="M 467 0 
+L 1030 0 
+L 1030 4544 
+L 467 4544 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-46" d="M 2957 1446 
+C 2970 1510 2976 1594 2976 1709 
+C 2976 2278 2714 3162 1696 3162 
+C 794 3162 243 2432 243 1498 
+C 243 563 813 -70 1766 -70 
+C 2259 -70 2605 38 2803 128 
+L 2701 531 
+C 2496 442 2246 371 1843 371 
+C 1274 371 794 685 781 1446 
+L 2957 1446 
+z
+M 787 1850 
+C 832 2240 1075 2758 1651 2758 
+C 2285 2758 2438 2202 2432 1850 
+L 787 1850 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-4f" d="M 467 0 
+L 1030 0 
+L 1030 1862 
+C 1030 1958 1043 2054 1069 2125 
+C 1171 2438 1459 2701 1824 2701 
+C 2355 2701 2541 2285 2541 1786 
+L 2541 0 
+L 3104 0 
+L 3104 1843 
+C 3104 2906 2438 3162 2010 3162 
+C 1498 3162 1139 2874 986 2586 
+L 973 2586 
+L 941 3098 
+L 442 3098 
+C 461 2842 467 2586 467 2259 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-48" d="M 3117 2253 
+C 3117 2624 3123 2880 3142 3098 
+L 2643 3098 
+L 2624 2630 
+L 2611 2630 
+C 2470 2886 2182 3162 1645 3162 
+C 928 3162 243 2573 243 1523 
+C 243 666 794 13 1562 13 
+C 2042 13 2381 243 2547 531 
+L 2560 531 
+L 2560 192 
+C 2560 -595 2138 -896 1562 -896 
+C 1178 -896 858 -781 653 -646 
+L 512 -1082 
+C 762 -1248 1171 -1338 1542 -1338 
+C 1933 -1338 2368 -1242 2675 -966 
+C 2970 -691 3117 -262 3117 454 
+L 3117 2253 
+z
+M 2554 1318 
+C 2554 1222 2541 1114 2509 1018 
+C 2394 659 2080 442 1728 442 
+C 1126 442 813 947 813 1555 
+C 813 2272 1197 2726 1734 2726 
+C 2150 2726 2419 2458 2522 2125 
+C 2547 2054 2554 1971 2554 1875 
+L 2554 1318 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-55" d="M 595 3674 
+L 595 3098 
+L 115 3098 
+L 115 2669 
+L 595 2669 
+L 595 979 
+C 595 614 659 339 813 166 
+C 947 19 1158 -70 1421 -70 
+C 1638 -70 1811 -32 1920 6 
+L 1894 435 
+C 1811 410 1722 397 1568 397 
+C 1254 397 1146 614 1146 998 
+L 1146 2669 
+L 1952 2669 
+L 1952 3098 
+L 1146 3098 
+L 1146 3840 
+L 595 3674 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-49" d="M 467 0 
+L 1030 0 
+L 1030 1869 
+C 1030 1971 1037 2054 1069 2138 
+C 1178 2438 1459 2694 1824 2694 
+C 2355 2694 2541 2278 2541 1779 
+L 2541 0 
+L 3104 0 
+L 3104 1843 
+C 3104 2906 2438 3162 2022 3162 
+C 1811 3162 1613 3104 1446 3008 
+C 1274 2912 1133 2765 1043 2605 
+L 1030 2605 
+L 1030 4544 
+L 467 4544 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-3c" d="M 1690 -717 
+L 1690 -365 
+L 960 -365 
+L 960 4038 
+L 1690 4038 
+L 1690 4390 
+L 518 4390 
+L 518 -717 
+L 1690 -717 
+z
+" transform="scale(0.015625)"/>
+       <path id="MinionPro-ItSubh-466" d="M 2867 672 
+C 2688 499 2470 358 2413 358 
+C 2368 358 2362 416 2394 602 
+C 2560 1453 2726 2182 2893 2842 
+L 2829 2842 
+L 2406 2669 
+C 2330 2310 2253 1978 2182 1670 
+C 1939 1203 1254 314 947 314 
+C 826 314 730 454 813 832 
+C 947 1440 1107 2125 1274 2816 
+L 1235 2842 
+L 800 2707 
+C 710 2298 461 1197 205 64 
+C 90 -410 -19 -941 -32 -1216 
+C -45 -1542 64 -1690 186 -1690 
+C 346 -1690 486 -1574 538 -1498 
+L 531 -1453 
+C 442 -1370 339 -1133 326 -794 
+C 314 -461 378 -58 448 211 
+L 461 211 
+C 512 -13 608 -77 717 -77 
+C 832 -77 960 -19 1120 109 
+C 1472 384 1792 806 2086 1222 
+L 2099 1222 
+C 2054 992 2010 806 1958 563 
+C 1843 51 1920 -77 2042 -77 
+C 2221 -77 2643 218 2938 563 
+L 2867 672 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-3e" d="M 128 4390 
+L 128 4038 
+L 858 4038 
+L 858 -365 
+L 128 -365 
+L 128 -717 
+L 1299 -717 
+L 1299 4390 
+L 128 4390 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#MinionPro-Subh-345"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(62.099945 0)"/>
+      <use xlink:href="#MyriadPro-Regular-24" transform="translate(83.299927 0)"/>
+      <use xlink:href="#MyriadPro-Regular-26" transform="translate(141.299866 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(190.499817 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4d" transform="translate(211.699799 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(235.299774 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4f" transform="translate(285.399719 0)"/>
+      <use xlink:href="#MyriadPro-Regular-48" transform="translate(340.899673 0)"/>
+      <use xlink:href="#MyriadPro-Regular-55" transform="translate(396.799622 0)"/>
+      <use xlink:href="#MyriadPro-Regular-49" transform="translate(429.899597 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(485.399551 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(506.599533 0)"/>
+      <use xlink:href="#MinionPro-ItSubh-466" transform="translate(534.999512 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4e" transform="translate(583.89946 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(667.299377 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M -1 70.675986 
+L 71.484877 70.779113 
+L 71.484877 70.779113 
+L 84.877559 80.948207 
+L 98.270242 90.608965 
+L 111.662924 99.792071 
+L 125.055607 108.525844 
+L 138.44829 116.836474 
+L 151.840972 124.748227 
+L 165.233655 132.28362 
+L 178.626338 139.463585 
+L 192.01902 146.30761 
+L 205.411703 152.833864 
+L 218.804385 159.05931 
+L 232.197068 164.999804 
+L 245.589751 170.67019 
+L 258.982433 176.084376 
+L 272.375116 181.255409 
+L 285.767798 186.195544 
+L 299.160481 190.916299 
+L 312.553164 195.428514 
+L 325.945846 199.742396 
+L 339.338529 203.867568 
+L 352.731212 207.813108 
+L 366.123894 211.587587 
+L 379.516577 215.199102 
+L 399.605601 220.327455 
+L 419.694625 225.130404 
+L 439.783649 229.630188 
+L 459.872672 233.847333 
+L 473.7204 236.598804 
+L 473.7204 236.598804 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M -1 70.377966 
+L 71.484877 70.779113 
+L 71.484877 83.364228 
+L 78.181218 88.446487 
+L 84.877559 93.336516 
+L 91.5739 98.032974 
+L 104.966583 106.987711 
+L 118.359266 115.451883 
+L 131.751948 123.480131 
+L 145.144631 131.106586 
+L 158.537314 138.357065 
+L 171.929996 145.253096 
+L 185.322679 151.813655 
+L 198.715361 158.056025 
+L 212.108044 163.99625 
+L 225.500727 169.649386 
+L 238.893409 175.029667 
+L 252.286092 180.150618 
+L 265.678775 185.02511 
+L 279.071457 189.665422 
+L 292.46414 194.083135 
+L 305.856822 198.289261 
+L 319.249505 202.294471 
+L 332.642188 206.108986 
+L 346.03487 209.742534 
+L 359.427553 213.204408 
+L 372.820235 216.503458 
+L 392.909259 221.165082 
+L 412.998283 225.506018 
+L 433.087307 229.551085 
+L 453.176331 233.32326 
+L 473.7204 236.919973 
+L 473.7204 236.919973 
+" clip-path="url(#pd5c25092b7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ff7f0e"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.699511 175.265013 
+L 44.699511 59.169569 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 44.699511 175.265013 
+L 232.197068 175.265013 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <!-- A -->
+    <g transform="translate(34.484199 58.919569) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-22" d="M 2662 1107 
+L 2995 0 
+L 4051 0 
+L 2707 4314 
+L 1427 4314 
+L 115 0 
+L 1120 0 
+L 1427 1107 
+L 2662 1107 
+z
+M 1568 1837 
+L 1824 2752 
+C 1894 3002 1958 3328 2022 3584 
+L 2035 3584 
+C 2099 3328 2176 3008 2253 2752 
+L 2522 1837 
+L 1568 1837 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-22"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 276.979416 175.265013 
+L 464.476973 175.265013 
+L 464.476973 59.169569 
+L 276.979416 59.169569 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_27">
+      <path d="M 303.764782 175.265013 
+L 303.764782 59.169569 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_28"/>
+     <g id="text_13">
+      <!-- 0.000 -->
+      <g transform="translate(291.340797 187.015013) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_29">
+      <path d="M 370.728195 175.265013 
+L 370.728195 59.169569 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_30"/>
+     <g id="text_14">
+      <!-- 0.005 -->
+      <g transform="translate(358.30421 187.015013) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-16" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_31">
+      <path d="M 437.691608 175.265013 
+L 437.691608 59.169569 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_32"/>
+     <g id="text_15">
+      <!-- 0.010 -->
+      <g transform="translate(425.267624 187.015013) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-12" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_33">
+      <path d="M 337.246488 175.265013 
+L 337.246488 59.169569 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_34"/>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_35">
+      <path d="M 404.209901 175.265013 
+L 404.209901 59.169569 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_36"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_37">
+      <path d="M 276.979416 163.655469 
+L 464.476973 163.655469 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_38"/>
+     <g id="text_16">
+      <!-- −80 -->
+      <g transform="translate(255.638791 167.780469) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-a6"/>
+       <use xlink:href="#MyriadPro-Regular-19" transform="translate(59.59375 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(110.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_39">
+      <path d="M 276.979416 117.217291 
+L 464.476973 117.217291 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_40"/>
+     <g id="text_17">
+      <!-- −40 -->
+      <g transform="translate(255.638791 121.342291) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-a6"/>
+       <use xlink:href="#MyriadPro-Regular-15" transform="translate(59.59375 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(110.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_41">
+      <path d="M 276.979416 70.779113 
+L 464.476973 70.779113 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_42"/>
+     <g id="text_18">
+      <!-- 0 -->
+      <g transform="translate(267.83676 74.904113) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_43">
+      <path d="M 276.979416 140.43638 
+L 464.476973 140.43638 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_44"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_45">
+      <path d="M 276.979416 93.998202 
+L 464.476973 93.998202 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_46"/>
+    </g>
+    <g id="text_19">
+     <!-- $\Delta$ CE length [$\mu$m] -->
+     <g transform="translate(247.729905 155.497291) rotate(-90) scale(0.11 -0.11)">
+      <use xlink:href="#MinionPro-Subh-345"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(62.099945 0)"/>
+      <use xlink:href="#MyriadPro-Regular-24" transform="translate(83.299927 0)"/>
+      <use xlink:href="#MyriadPro-Regular-26" transform="translate(141.299866 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(190.499817 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4d" transform="translate(211.699799 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(235.299774 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4f" transform="translate(285.399719 0)"/>
+      <use xlink:href="#MyriadPro-Regular-48" transform="translate(340.899673 0)"/>
+      <use xlink:href="#MyriadPro-Regular-55" transform="translate(396.799622 0)"/>
+      <use xlink:href="#MyriadPro-Regular-49" transform="translate(429.899597 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(485.399551 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(506.599533 0)"/>
+      <use xlink:href="#MinionPro-ItSubh-466" transform="translate(534.999512 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4e" transform="translate(583.89946 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(667.299377 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_47">
+    <path d="M -1 70.15633 
+L 169.837956 70.570192 
+L 310.461123 70.900859 
+L 317.157464 71.247895 
+L 323.853806 71.818564 
+L 330.550147 72.611117 
+L 337.246488 73.623712 
+L 343.94283 74.854417 
+L 350.639171 76.301218 
+L 357.335512 77.962016 
+L 364.031853 79.834633 
+L 370.728195 81.916814 
+L 377.424536 84.206232 
+L 384.120877 86.700491 
+L 390.817219 89.397127 
+L 397.51356 92.293618 
+L 404.209901 95.387379 
+L 410.906243 98.675773 
+L 417.602584 102.156111 
+L 424.298925 105.825659 
+L 430.995267 109.681637 
+L 451.084291 121.782175 
+L 464.476973 129.458377 
+L 473.7204 134.533019 
+L 473.7204 134.533019 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M -1 68.737914 
+L 129.659908 69.733583 
+L 276.979416 70.636111 
+L 303.764782 70.779113 
+L 310.461123 71.539661 
+L 317.157464 72.432802 
+L 323.853806 73.472781 
+L 330.550147 74.67865 
+L 337.246488 76.072509 
+L 343.94283 77.674943 
+L 350.639171 79.499968 
+L 357.335512 81.553245 
+L 364.031853 83.834417 
+L 370.728195 86.340841 
+L 377.424536 89.068926 
+L 384.120877 92.014415 
+L 390.817219 95.172616 
+L 397.51356 98.538585 
+L 404.209901 102.107266 
+L 410.906243 105.873557 
+L 417.602584 109.832367 
+L 424.298925 113.978668 
+L 430.995267 118.307507 
+L 437.691608 122.813982 
+L 451.084291 130.533443 
+L 464.476973 137.844687 
+L 473.7204 142.661393 
+L 473.7204 142.661393 
+" clip-path="url(#p82914b153d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ff7f0e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 276.979416 175.265013 
+L 276.979416 59.169569 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 276.979416 175.265013 
+L 464.476973 175.265013 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <!-- B -->
+    <g transform="translate(267.334729 58.919569) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-23" d="M 422 19 
+C 640 -13 998 -45 1478 -45 
+C 2336 -45 2861 96 3174 346 
+C 3443 563 3622 870 3622 1267 
+C 3622 1818 3258 2195 2765 2323 
+L 2765 2336 
+C 3251 2522 3475 2874 3475 3251 
+C 3475 3648 3264 3942 2963 4102 
+C 2643 4288 2278 4346 1683 4346 
+C 1190 4346 678 4301 422 4256 
+L 422 19 
+z
+M 1389 3610 
+C 1466 3622 1587 3635 1805 3635 
+C 2246 3635 2496 3462 2496 3136 
+C 2496 2816 2227 2605 1709 2605 
+L 1389 2605 
+L 1389 3610 
+z
+M 1389 1907 
+L 1722 1907 
+C 2208 1907 2598 1734 2598 1306 
+C 2598 851 2208 678 1766 678 
+C 1600 678 1485 678 1389 691 
+L 1389 1907 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-23"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_49">
+     <path d="M 420.862229 153.029159 
+L 427.734479 153.029159 
+L 434.606729 153.029159 
+" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+    </g>
+    <g id="text_21">
+     <!-- Hill -->
+     <g transform="translate(439.188229 156.236209) scale(0.09163 -0.09163)">
+      <defs>
+       <path id="MyriadPro-Regular-29" d="M 480 4314 
+L 480 0 
+L 1043 0 
+L 1043 2022 
+L 3130 2022 
+L 3130 0 
+L 3693 0 
+L 3693 4314 
+L 3130 4314 
+L 3130 2509 
+L 1043 2509 
+L 1043 4314 
+L 480 4314 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-4a" d="M 1030 0 
+L 1030 3098 
+L 467 3098 
+L 467 0 
+L 1030 0 
+z
+M 749 4320 
+C 538 4320 397 4160 397 3968 
+C 397 3776 531 3622 736 3622 
+C 960 3622 1094 3776 1094 3968 
+C 1094 4166 954 4320 749 4320 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#MyriadPro-Regular-29"/>
+      <use xlink:href="#MyriadPro-Regular-4a" transform="translate(66.203125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4d" transform="translate(89.609375 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4d" transform="translate(113.203125 0)"/>
+     </g>
+    </g>
+    <g id="line2d_50">
+     <path d="M 420.862229 164.024759 
+L 427.734479 164.024759 
+L 434.606729 164.024759 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ff7f0e"/>
+    </g>
+    <g id="text_22">
+     <!-- Huxley -->
+     <g transform="translate(439.188229 167.231809) scale(0.09163 -0.09163)">
+      <defs>
+       <path id="MyriadPro-Regular-56" d="M 3059 3098 
+L 2496 3098 
+L 2496 1203 
+C 2496 1094 2477 992 2445 915 
+C 2342 659 2080 397 1702 397 
+C 1197 397 1011 800 1011 1389 
+L 1011 3098 
+L 448 3098 
+L 448 1286 
+C 448 205 1030 -70 1517 -70 
+C 2067 -70 2400 256 2541 506 
+L 2554 506 
+L 2586 0 
+L 3085 0 
+C 3066 243 3059 525 3059 851 
+L 3059 3098 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-59" d="M 102 3098 
+L 1152 1581 
+L 51 0 
+L 672 0 
+L 1120 698 
+C 1242 883 1344 1050 1446 1235 
+L 1459 1235 
+C 1568 1050 1670 877 1792 698 
+L 2253 0 
+L 2886 0 
+L 1805 1600 
+L 2861 3098 
+L 2246 3098 
+L 1818 2438 
+C 1709 2272 1606 2112 1504 1933 
+L 1491 1933 
+C 1389 2106 1293 2259 1171 2432 
+L 730 3098 
+L 102 3098 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-5a" d="M 58 3098 
+L 1197 243 
+C 1229 173 1242 128 1242 96 
+C 1242 64 1222 19 1197 -38 
+C 1062 -326 877 -544 723 -666 
+C 557 -806 371 -896 230 -941 
+L 371 -1408 
+C 512 -1382 781 -1286 1062 -1050 
+C 1446 -710 1722 -173 2125 890 
+L 2970 3098 
+L 2374 3098 
+L 1760 1280 
+C 1683 1056 1619 819 1562 634 
+L 1549 634 
+C 1498 819 1421 1062 1344 1267 
+L 672 3098 
+L 58 3098 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#MyriadPro-Regular-29"/>
+      <use xlink:href="#MyriadPro-Regular-56" transform="translate(65.203125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-59" transform="translate(120.296875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4d" transform="translate(166.59375 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(190.1875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-5a" transform="translate(240.28125 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_8">
+    <path d="M 44.699511 320.360937 
+L 232.197068 320.360937 
+L 232.197068 204.265493 
+L 44.699511 204.265493 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_11">
+     <g id="line2d_51">
+      <path d="M 71.484877 320.360937 
+L 71.484877 204.265493 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_52"/>
+     <g id="text_23">
+      <!-- 0.000 -->
+      <g transform="translate(59.060892 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_53">
+      <path d="M 138.44829 320.360937 
+L 138.44829 204.265493 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_54"/>
+     <g id="text_24">
+      <!-- 0.005 -->
+      <g transform="translate(126.024305 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-16" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_55">
+      <path d="M 205.411703 320.360937 
+L 205.411703 204.265493 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_56"/>
+     <g id="text_25">
+      <!-- 0.010 -->
+      <g transform="translate(192.987718 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-12" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_57">
+      <path d="M 104.966583 320.360937 
+L 104.966583 204.265493 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_58"/>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_59">
+      <path d="M 171.929996 320.360937 
+L 171.929996 204.265493 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_60"/>
+    </g>
+    <g id="text_26">
+     <!-- Time [s] -->
+     <g transform="translate(120.68243 347.110937) scale(0.11 -0.11)">
+      <defs>
+       <path id="MyriadPro-Regular-35" d="M 1306 0 
+L 1869 0 
+L 1869 3840 
+L 3187 3840 
+L 3187 4314 
+L -6 4314 
+L -6 3840 
+L 1306 3840 
+L 1306 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-54" d="M 256 147 
+C 474 19 787 -70 1126 -70 
+C 1850 -70 2278 314 2278 864 
+C 2278 1325 1997 1594 1466 1792 
+C 1062 1952 883 2067 883 2323 
+C 883 2554 1062 2746 1395 2746 
+C 1683 2746 1907 2637 2029 2560 
+L 2163 2970 
+C 1997 3078 1722 3162 1408 3162 
+C 749 3162 339 2752 339 2253 
+C 339 1882 602 1581 1165 1376 
+C 1574 1222 1734 1082 1734 813 
+C 1734 550 1542 352 1139 352 
+C 858 352 563 467 390 570 
+L 256 147 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#MyriadPro-Regular-35"/>
+      <use xlink:href="#MyriadPro-Regular-4a" transform="translate(48.5 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4e" transform="translate(71.90625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(155.3125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(205.40625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(226.609375 0)"/>
+      <use xlink:href="#MyriadPro-Regular-54" transform="translate(255.015625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(294.609375 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_11">
+     <g id="line2d_61">
+      <path d="M 44.699511 308.751393 
+L 232.197068 308.751393 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_62"/>
+     <g id="text_27">
+      <!-- 10 -->
+      <g transform="translate(29.914199 312.876393) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_63">
+      <path d="M 44.699511 262.313215 
+L 232.197068 262.313215 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_64"/>
+     <g id="text_28">
+      <!-- 12 -->
+      <g transform="translate(29.914199 266.438215) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-13" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_65">
+      <path d="M 44.699511 215.875038 
+L 232.197068 215.875038 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_66"/>
+     <g id="text_29">
+      <!-- 14 -->
+      <g transform="translate(29.914199 220.000038) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-15" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_67">
+      <path d="M 44.699511 285.532304 
+L 232.197068 285.532304 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_68"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_69">
+      <path d="M 44.699511 239.094126 
+L 232.197068 239.094126 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_70"/>
+    </g>
+    <g id="text_30">
+     <!-- CE force [N] -->
+     <g transform="translate(15.45 288.769934) rotate(-90) scale(0.11 -0.11)">
+      <defs>
+       <path id="MyriadPro-Regular-47" d="M 1082 0 
+L 1082 2669 
+L 1830 2669 
+L 1830 3098 
+L 1082 3098 
+L 1082 3264 
+C 1082 3744 1203 4160 1683 4160 
+C 1850 4160 1958 4128 2042 4090 
+L 2118 4525 
+C 2010 4570 1843 4614 1638 4614 
+C 1376 4614 1094 4531 883 4326 
+C 627 4077 525 3680 525 3245 
+L 525 3098 
+L 96 3098 
+L 96 2669 
+L 525 2669 
+L 525 0 
+L 1082 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-50" d="M 1779 3162 
+C 928 3162 243 2554 243 1523 
+C 243 544 896 -70 1728 -70 
+C 2470 -70 3270 429 3270 1574 
+C 3270 2515 2669 3162 1779 3162 
+z
+M 1766 2739 
+C 2432 2739 2694 2080 2694 1555 
+C 2694 858 2291 352 1754 352 
+C 1203 352 819 864 819 1542 
+C 819 2125 1107 2739 1766 2739 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-53" d="M 467 0 
+L 1030 0 
+L 1030 1651 
+C 1030 1741 1037 1837 1050 1914 
+C 1126 2336 1408 2630 1805 2630 
+C 1882 2630 1939 2630 1997 2618 
+L 1997 3149 
+C 1946 3155 1901 3162 1843 3162 
+C 1466 3162 1120 2899 979 2483 
+L 960 2483 
+L 934 3098 
+L 442 3098 
+C 461 2810 467 2496 467 2131 
+L 467 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-44" d="M 2579 531 
+C 2419 461 2208 384 1888 384 
+C 1274 384 813 826 813 1542 
+C 813 2182 1197 2714 1907 2714 
+C 2214 2714 2426 2637 2560 2566 
+L 2688 2995 
+C 2534 3078 2240 3162 1907 3162 
+C 896 3162 243 2464 243 1510 
+C 243 563 851 -70 1786 -70 
+C 2202 -70 2528 38 2675 109 
+L 2579 531 
+z
+" transform="scale(0.015625)"/>
+       <path id="MyriadPro-Regular-2f" d="M 1011 0 
+L 1011 1843 
+C 1011 2560 1005 3078 973 3622 
+L 992 3629 
+C 1203 3162 1491 2669 1792 2189 
+L 3162 0 
+L 3725 0 
+L 3725 4314 
+L 3200 4314 
+L 3200 2509 
+C 3200 1837 3213 1312 3264 736 
+L 3245 730 
+C 3046 1171 2790 1626 2477 2131 
+L 1101 4314 
+L 486 4314 
+L 486 0 
+L 1011 0 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#MyriadPro-Regular-24"/>
+      <use xlink:href="#MyriadPro-Regular-26" transform="translate(58 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(107.203125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-47" transform="translate(128.40625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-50" transform="translate(156.3125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-53" transform="translate(211.21875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-44" transform="translate(242.921875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(287.125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(337.21875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(358.421875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-2f" transform="translate(386.828125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(452.625 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_71">
+    <path d="M -1 233.150019 
+L 71.484877 233.119166 
+L 71.484877 298.668523 
+L 91.5739 294.65441 
+L 111.662924 290.906476 
+L 131.751948 287.404963 
+L 151.840972 284.131859 
+L 171.929996 281.070704 
+L 192.01902 278.206427 
+L 212.108044 275.525202 
+L 238.893409 272.213168 
+L 265.678775 269.176715 
+L 292.46414 266.391269 
+L 319.249505 263.834714 
+L 346.03487 261.487102 
+L 372.820235 259.330408 
+L 406.301942 256.878301 
+L 439.783649 254.670534 
+L 473.7204 252.656379 
+L 473.7204 252.656379 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M -1 234.135646 
+L 71.484877 234.015815 
+L 71.484877 296.117441 
+L 84.877559 293.449387 
+L 104.966583 289.773608 
+L 125.055607 286.375775 
+L 145.144631 283.213032 
+L 165.233655 280.263995 
+L 185.322679 277.513021 
+L 205.411703 274.946837 
+L 232.197068 271.792059 
+L 258.982433 268.91822 
+L 285.767798 266.300936 
+L 312.553164 263.917707 
+L 339.338529 261.747463 
+L 366.123894 259.77052 
+L 399.605601 257.543585 
+L 433.087307 255.557978 
+L 466.569014 253.784735 
+L 473.7204 253.431217 
+L 473.7204 253.431217 
+" clip-path="url(#p378c6fb8b4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ff7f0e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 44.699511 320.360937 
+L 44.699511 204.265493 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 44.699511 320.360937 
+L 232.197068 320.360937 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_31">
+    <!-- C -->
+    <g transform="translate(35.154511 204.015493) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-24" d="M 3443 883 
+C 3245 800 2925 742 2624 742 
+C 1760 742 1248 1286 1248 2150 
+C 1248 3110 1850 3578 2618 3578 
+C 2970 3578 3245 3501 3437 3418 
+L 3642 4186 
+C 3469 4282 3085 4378 2579 4378 
+C 1274 4378 224 3565 224 2093 
+C 224 864 992 -70 2483 -70 
+C 3002 -70 3411 32 3584 115 
+L 3443 883 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-24"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_11">
+    <path d="M 276.979416 320.360937 
+L 464.476973 320.360937 
+L 464.476973 204.265493 
+L 276.979416 204.265493 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_16">
+     <g id="line2d_73">
+      <path d="M 303.764782 320.360937 
+L 303.764782 204.265493 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_74"/>
+     <g id="text_32">
+      <!-- 0.000 -->
+      <g transform="translate(291.340797 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_75">
+      <path d="M 370.728195 320.360937 
+L 370.728195 204.265493 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_76"/>
+     <g id="text_33">
+      <!-- 0.005 -->
+      <g transform="translate(358.30421 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-16" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_77">
+      <path d="M 437.691608 320.360937 
+L 437.691608 204.265493 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_78"/>
+     <g id="text_34">
+      <!-- 0.010 -->
+      <g transform="translate(425.267624 332.110937) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-11"/>
+       <use xlink:href="#MyriadPro-Regular-f" transform="translate(51.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(72 0)"/>
+       <use xlink:href="#MyriadPro-Regular-12" transform="translate(123.296875 0)"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(174.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_79">
+      <path d="M 337.246488 320.360937 
+L 337.246488 204.265493 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_80"/>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_81">
+      <path d="M 404.209901 320.360937 
+L 404.209901 204.265493 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_82"/>
+    </g>
+    <g id="text_35">
+     <!-- Time [s] -->
+     <g transform="translate(352.962335 347.110937) scale(0.11 -0.11)">
+      <use xlink:href="#MyriadPro-Regular-35"/>
+      <use xlink:href="#MyriadPro-Regular-4a" transform="translate(48.5 0)"/>
+      <use xlink:href="#MyriadPro-Regular-4e" transform="translate(71.90625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(155.3125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(205.40625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(226.609375 0)"/>
+      <use xlink:href="#MyriadPro-Regular-54" transform="translate(255.015625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(294.609375 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_16">
+     <g id="line2d_83">
+      <path d="M 276.979416 308.751393 
+L 464.476973 308.751393 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_84"/>
+     <g id="text_36">
+      <!-- 10 -->
+      <g transform="translate(262.194104 312.876393) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-11" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_85">
+      <path d="M 276.979416 262.313215 
+L 464.476973 262.313215 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_86"/>
+     <g id="text_37">
+      <!-- 12 -->
+      <g transform="translate(262.194104 266.438215) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-13" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_87">
+      <path d="M 276.979416 215.875038 
+L 464.476973 215.875038 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_88"/>
+     <g id="text_38">
+      <!-- 14 -->
+      <g transform="translate(262.194104 220.000038) scale(0.11 -0.11)">
+       <use xlink:href="#MyriadPro-Regular-12"/>
+       <use xlink:href="#MyriadPro-Regular-15" transform="translate(51.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_89">
+      <path d="M 276.979416 285.532304 
+L 464.476973 285.532304 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_90"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_91">
+      <path d="M 276.979416 239.094126 
+L 464.476973 239.094126 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #eeeeee"/>
+     </g>
+     <g id="line2d_92"/>
+    </g>
+    <g id="text_39">
+     <!-- CE force [N] -->
+     <g transform="translate(247.729905 288.769934) rotate(-90) scale(0.11 -0.11)">
+      <use xlink:href="#MyriadPro-Regular-24"/>
+      <use xlink:href="#MyriadPro-Regular-26" transform="translate(58 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(107.203125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-47" transform="translate(128.40625 0)"/>
+      <use xlink:href="#MyriadPro-Regular-50" transform="translate(156.3125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-53" transform="translate(211.21875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-44" transform="translate(242.921875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-46" transform="translate(287.125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-1" transform="translate(337.21875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3c" transform="translate(358.421875 0)"/>
+      <use xlink:href="#MyriadPro-Regular-2f" transform="translate(386.828125 0)"/>
+      <use xlink:href="#MyriadPro-Regular-3e" transform="translate(452.625 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_93">
+    <path d="M -1 233.305467 
+L 303.764782 233.119166 
+L 317.157464 239.888158 
+L 330.550147 246.32015 
+L 343.94283 252.427828 
+L 357.335512 258.223768 
+L 370.728195 263.720409 
+L 384.120877 268.930021 
+L 397.51356 273.864684 
+L 410.906243 278.536262 
+L 424.298925 282.956385 
+L 437.691608 287.136423 
+L 457.780632 283.880723 
+L 473.7204 281.450736 
+L 473.7204 281.450736 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_94">
+    <path d="M -1 234.625324 
+L 250.194051 234.103045 
+L 303.764782 234.015815 
+L 317.157464 240.424711 
+L 330.550147 246.592767 
+L 343.94283 252.479558 
+L 357.335512 258.053971 
+L 370.728195 263.315694 
+L 384.120877 268.278602 
+L 397.51356 272.959354 
+L 410.906243 277.375161 
+L 424.298925 281.542808 
+L 437.691608 285.478015 
+L 457.780632 282.354969 
+L 473.7204 280.039701 
+L 473.7204 280.039701 
+" clip-path="url(#pa6a366e847)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #ff7f0e"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 276.979416 320.360937 
+L 276.979416 204.265493 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 276.979416 320.360937 
+L 464.476973 320.360937 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_40">
+    <!-- D -->
+    <g transform="translate(266.324104 204.015493) scale(0.11 -0.11)">
+     <defs>
+      <path id="MyriadPro-Bold-25" d="M 422 19 
+C 659 -13 1024 -45 1530 -45 
+C 2374 -45 3072 134 3526 512 
+C 3936 864 4237 1434 4237 2259 
+C 4237 3021 3955 3552 3507 3885 
+C 3098 4192 2560 4346 1734 4346 
+C 1248 4346 781 4307 422 4250 
+L 422 19 
+z
+M 1395 3558 
+C 1478 3578 1626 3597 1837 3597 
+C 2682 3597 3206 3123 3206 2227 
+C 3206 1197 2624 710 1734 717 
+C 1619 717 1478 717 1395 736 
+L 1395 3558 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#MyriadPro-Bold-25"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2e6efad93b">
+   <rect x="44.699511" y="21.45" width="187.497557" height="23.219089"/>
+  </clipPath>
+  <clipPath id="p335be10d87">
+   <rect x="276.979416" y="21.45" width="187.497557" height="23.219089"/>
+  </clipPath>
+  <clipPath id="pd5c25092b7">
+   <rect x="44.699511" y="59.169569" width="187.497557" height="116.095444"/>
+  </clipPath>
+  <clipPath id="p82914b153d">
+   <rect x="276.979416" y="59.169569" width="187.497557" height="116.095444"/>
+  </clipPath>
+  <clipPath id="p378c6fb8b4">
+   <rect x="44.699511" y="204.265493" width="187.497557" height="116.095444"/>
+  </clipPath>
+  <clipPath id="pa6a366e847">
+   <rect x="276.979416" y="204.265493" width="187.497557" height="116.095444"/>
+  </clipPath>
+ </defs>
+</svg>

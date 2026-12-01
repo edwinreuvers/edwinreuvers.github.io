@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Edwin D.H.M. Reuvers">
+<meta name="author" content="Koen K. Lemaire">
+<meta name="author" content="Dinant A. Kistemaker">
+<meta name="dcterms.date" content="2026-11-27">
+
+<title>Hill-type and cross-bridge muscle models fundamentally differ in their response to quick-releases – QR-Hill-vs-CB</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f104a9fbce0388f9340084c938a4dd02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/iconify-2.0.0/iconify-icon.min.js"></script>
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+</script>
+<script type="text/javascript" id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+</script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">QR-Hill-vs-CB</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../data/readme.html"> 
+<span class="menu-text"><iconify-icon inline="" icon="fa6-regular:floppy-disk" aria-label="Icon floppy-disk from fa6-regular Iconify.design set." title="Icon floppy-disk from fa6-regular Iconify.design set."></iconify-icon> Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../analysis/readme.html"> 
+<span class="menu-text"><iconify-icon inline="" icon="fa6-solid:magnifying-glass-chart" aria-label="Icon magnifying-glass-chart from fa6-solid Iconify.design set." title="Icon magnifying-glass-chart from fa6-solid Iconify.design set."></iconify-icon> Analysis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../figures/all_figures.html"> 
+<span class="menu-text"><iconify-icon inline="" icon="carbon:qq-plot" aria-label="Icon qq-plot from carbon Iconify.design set." title="Icon qq-plot from carbon Iconify.design set."></iconify-icon> Figures</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../tables/all_tables.html"> 
+<span class="menu-text"><iconify-icon inline="" icon="carbon:data-table" aria-label="Icon data-table from carbon Iconify.design set." title="Icon data-table from carbon Iconify.design set."></iconify-icon> Tables</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../manuscript/preprint.html" aria-current="page"> 
+<span class="menu-text"><iconify-icon inline="" icon="carbon:document" aria-label="Icon document from carbon Iconify.design set." title="Icon document from carbon Iconify.design set."></iconify-icon> Manuscript</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/edwinreuvers.bsky.social"> 
+<span class="menu-text"><iconify-icon inline="" icon="bi:bluesky" aria-label="Icon bluesky from bi Iconify.design set." title="Bluesky"></iconify-icon></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://github.com/edwinreuvers"> 
+<span class="menu-text"><iconify-icon inline="" icon="bi:github" aria-label="Icon github from bi Iconify.design set." title="GitHub"></iconify-icon></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
+  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods"><span class="header-section-number">2</span> Methods</a>
+  <ul class="collapse">
+  <li><a href="#muscletendon-complex-models" id="toc-muscletendon-complex-models" class="nav-link" data-scroll-target="#muscletendon-complex-models"><span class="header-section-number">2.1</span> Muscle–tendon complex models</a></li>
+  <li><a href="#quick-release-simulations" id="toc-quick-release-simulations" class="nav-link" data-scroll-target="#quick-release-simulations"><span class="header-section-number">2.2</span> Quick-release simulations</a></li>
+  <li><a href="#ce-length-change-in-response-to-an-instantaneous-quick-release" id="toc-ce-length-change-in-response-to-an-instantaneous-quick-release" class="nav-link" data-scroll-target="#ce-length-change-in-response-to-an-instantaneous-quick-release"><span class="header-section-number">2.3</span> CE length change in response to an instantaneous quick-release</a></li>
+  </ul></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results"><span class="header-section-number">3</span> Results</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion"><span class="header-section-number">4</span> Discussion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#supplementary-material" id="toc-supplementary-material" class="nav-link" data-scroll-target="#supplementary-material">Supplementary material</a>
+  <ul class="collapse">
+  <li><a href="#instantaneous-length-changes-in-the-huxley-type-mtc-model" id="toc-instantaneous-length-changes-in-the-huxley-type-mtc-model" class="nav-link" data-scroll-target="#instantaneous-length-changes-in-the-huxley-type-mtc-model">Instantaneous length changes in the Huxley-type MTC model</a></li>
+  </ul></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="preprint.pdf"><i class="bi bi-file-pdf"></i>PDF (preprint)</a></li></ul></div><div class="quarto-alternate-notebooks"><h2>Notebooks</h2><ul><li><a href="../figures/all_figures.html"><i class="bi bi-journal-code"></i>Figures</a></li><li><a href="../tables/all_tables.html"><i class="bi bi-journal-code"></i>Tables</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Hill-type and cross-bridge muscle models fundamentally differ in their response to quick-releases</h1>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Authors</div>
+  <div class="quarto-title-meta-heading">Affiliation</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author"><a href="https://edwinreuvers.com/">Edwin D.H.M. Reuvers</a> <a href="mailto:edwin.reuvers.academia@pm.me" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/https://orcid.org/0000-0001-8932-1959" class="quarto-title-author-orcid" aria-label="ORCID profile for Edwin D.H.M. Reuvers"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Vrije Universiteit Amsterdam
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Koen K. Lemaire <a href="mailto:k.k.lemaire2@vu.nl" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/https://orcid.org/0000-0003-3772-729X" class="quarto-title-author-orcid" aria-label="ORCID profile for Koen K. Lemaire"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Vrije Universiteit Amsterdam
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Dinant A. Kistemaker <a href="mailto:da.kistemaker@vu.nl" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/https://orcid.org/0000-0003-1535-009X" class="quarto-title-author-orcid" aria-label="ORCID profile for Dinant A. Kistemaker"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Vrije Universiteit Amsterdam
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 27, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstract</div>
+    <p>The mechanical behaviour of muscles during rapid shortening is an important aspect of muscle mechanics and is commonly investigated using quick-release experiments. Interpreting such experiments requires distinguishing between shortening of the contractile tissue (contractile element; CE) and that of the series elastic tissue. Quantifying their respective contributions depends on (implicit) modelling assumptions. Here, we examined how Hill-type and cross-bridge models differ in their predictions of CE behaviour during quick-releases. We used a Hill-type and a two-state Huxley-type muscle–tendon complex (MTC) model with matched steady-state concentric CE force–velocity relationships. These models were used to simulate (1) instantaneous quick-releases, to distinguish the instantaneous CE response from subsequent shortening, and (2) 10-ms quick-releases resembling experimental conditions. Responses to instantaneous quick-releases differed fundamentally between models. In the Huxley-type model, an instantaneous decrease in MTC length caused an instantaneous decrease in CE length through elastic deformation of attached cross-bridges. In the Hill-type model, CE velocity changed instantaneously according to the force–velocity relationship, without an instantaneous change in CE length. Subsequent CE shortening velocity was lower in the Huxley-type than in the Hill-type model, reducing the between-model difference between CE length change, although the decrease in CE length remained slightly greater in the Huxley-type model after 10 ms. For 10-ms quick-releases matching experimental conditions, the decrease in CE length was also greater in the Huxley-type model than in the Hill-type model. Our findings demonstrate that Hill-type and cross-bridge muscle models differ in both their instantaneous response to quick-releases and their subsequent CE shortening.</p>
+  </div>
+</div>
+
+
+</header>
+
+
+<section id="introduction" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
+<p>Experiments imposing quick changes in force or length on muscles have long been used to investigate muscle mechanics <span class="citation" data-cites="bahler_series_1967 cavagna_series_1970 ettema_properties_1989 ford_tension_1977 hill_heat_1938 hof_vivo_1998 huxley_proposed_1971 jewell_analysis_1958 wilkie_relation_1949">(e.g. <a href="#ref-bahler_series_1967" role="doc-biblioref">Bahler 1967</a>; <a href="#ref-cavagna_series_1970" role="doc-biblioref">Cavagna 1970</a>; <a href="#ref-ettema_properties_1989" role="doc-biblioref">Ettema and Huijing 1989</a>; <a href="#ref-ford_tension_1977" role="doc-biblioref">Ford et al. 1977</a>; <a href="#ref-hill_heat_1938" role="doc-biblioref">Hill 1938</a>; <a href="#ref-hof_vivo_1998" role="doc-biblioref">Hof 1998</a>; <a href="#ref-huxley_proposed_1971" role="doc-biblioref">Huxley and Simmons 1971</a>; <a href="#ref-jewell_analysis_1958" role="doc-biblioref">Jewell and Wilkie 1958</a>; <a href="#ref-wilkie_relation_1949" role="doc-biblioref">Wilkie 1949</a>)</span>. Interpreting these experiments requires distinguishing the response of the contractile and elastic components that compromise a muscle–tendon complex (MTC). For example, to estimate series elastic element (SEE) stiffness from quick-release experiments, the imposed MTC length is commonly attributed entirely to SEE length change <span class="citation" data-cites="blumel_determining_2012">(e.g. <a href="#ref-blumel_determining_2012" role="doc-biblioref">Blümel et al. 2012</a>)</span>. However, as acknowledged by <span class="citation" data-cites="hill_series_1950">Hill (<a href="#ref-hill_series_1950" role="doc-biblioref">1950</a>)</span>, the contractile element (CE) also shortens during a quick-release. This has important consequences, as ignoring CE shortening leads to overestimating SEE shortening and, consequently, underestimating SEE stiffness <span class="citation" data-cites="reuvers_accuracy_2025">(<a href="#ref-reuvers_accuracy_2025" role="doc-biblioref">Reuvers and Kistemaker 2025</a>)</span>.</p>
+<p>In isolated muscle fibres, a rapid shortening step immediately decreases force, followed by a slower change towards steady state <span class="citation" data-cites="huxley_proposed_1971 ford_tension_1977">(<a href="#ref-huxley_proposed_1971" role="doc-biblioref">Huxley and Simmons 1971</a>; <a href="#ref-ford_tension_1977" role="doc-biblioref">Ford et al. 1977</a>)</span>. Conversly, a rapid decrease in force immediately decreases fibre length <span class="citation" data-cites="piazzesi_size_2002">(<a href="#ref-piazzesi_size_2002" role="doc-biblioref">Piazzesi et al. 2002</a>)</span>. Quick-release experiments on whole MTC preparations impose rapid decreases in either MTC length <span class="citation" data-cites="blange_elasticity_1972 ettema_properties_1989 woittiez_multipurpose_1987">(e.g. <a href="#ref-blange_elasticity_1972" role="doc-biblioref">Blangé et al. 1972</a>; <a href="#ref-ettema_properties_1989" role="doc-biblioref">Ettema and Huijing 1989</a>; <a href="#ref-woittiez_multipurpose_1987" role="doc-biblioref"><span class="nocase">Woittiez et al.</span> 1987</a>)</span> or force <span class="citation" data-cites="allen_mechanical_2022 bahler_series_1967 cavagna_series_1970 jewell_analysis_1958 joyce_isotonic_1969 wells_comparison_1965">(e.g. <a href="#ref-allen_mechanical_2022" role="doc-biblioref">Allen and Barclay 2022</a>; <a href="#ref-bahler_series_1967" role="doc-biblioref">Bahler 1967</a>; <a href="#ref-cavagna_series_1970" role="doc-biblioref">Cavagna 1970</a>; <a href="#ref-jewell_analysis_1958" role="doc-biblioref">Jewell and Wilkie 1958</a>; <a href="#ref-joyce_isotonic_1969" role="doc-biblioref">Joyce and Rack 1969</a>; <a href="#ref-wells_comparison_1965" role="doc-biblioref">Wells 1965</a>)</span>, and similarly lead to rapid changes in CE force and length.</p>
+<p>The interpretation of quick-releases depends on the assumed mechanical and dynamical behaviour of CE. In cross-bridge models <span class="citation" data-cites="huxley_muscle_1957">(e.g. <a href="#ref-huxley_muscle_1957" role="doc-biblioref">Huxley 1957</a>)</span> and their distribution-moment approximations <span class="citation" data-cites="zahalak_distribution-moment_1981">(e.g. <a href="#ref-zahalak_distribution-moment_1981" role="doc-biblioref">Zahalak 1981</a>)</span>, CE force depends on the distribution of attached cross-bridges over bond lengths, <span class="math inline">\(n(x)\)</span>. This distribution is subject to the dynamics of attachment and detachment and consequently cannot change shape instantaneously. An instantaneous change in CE force therefore involves an instantaneous shift of the cross-bridge distribution, corresponding to an instantaneous change in CE length. Subsequent CE shortening (velocity) then depends on cross-bridge kinetics. This response to a quick-release is fundamentally different from that of Hill-type models. In Hill-type models, CE length change is obtained by integrating CE velocity over time. An instantaneous change in CE force therefore changes CE velocity but cannot produce an instantaneous change in CE length. Subsequent CE shortening (velocity) then depends on the CE force–velocity relationship. Consequently, what can be inferred from quick-release experiments about the instantaneous CE response and subsequent CE shortening depends on the assumptions made about muscle mechanics and dynamics.</p>
+<p>The objective of this study was to examine the differences in CE behaviour during quick-releases between Hill-type and cross-bridge models, both qualitatively and quantitatively. For this purpose, we simulated quick-releases using a Hill-type and a two-state Huxley-type MTC model and examined the resulting CE length changes.</p>
+</section>
+<section id="methods" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="methods"><span class="header-section-number">2</span> Methods</h2>
+<section id="muscletendon-complex-models" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="muscletendon-complex-models"><span class="header-section-number">2.1</span> Muscle–tendon complex models</h3>
+<p>Both the Hill-type and Huxley-type MTC model comprised a contractile element (CE) arranged in series with a series elastic element (SEE) and in parallel with a parallel elastic element (PEE). The models used identical excitation dynamics and force–length relationships for CE, SEE, and PEE. Muscle parameter values were taken from rat <em>m. gastrocnemius medialis</em> set GM1 in Table S1 of <span class="citation" data-cites="reuvers_accuracy_2025">Reuvers and Kistemaker (<a href="#ref-reuvers_accuracy_2025" role="doc-biblioref">2025</a>)</span>. The Hill-type and Huxley-type models are described in full by <span class="citation" data-cites="reuvers_accuracy_2025">Reuvers and Kistemaker (<a href="#ref-reuvers_accuracy_2025" role="doc-biblioref">2025</a>)</span> and <span class="citation" data-cites="lemaire_comparison_2016"><span class="nocase">Lemaire et al.</span> (<a href="#ref-lemaire_comparison_2016" role="doc-biblioref">2016</a>)</span>, respectively. Below, we describe only the modifications and details relevant to the present study.</p>
+<p>In our Huxley-type model, cross-bridge attachment and detachment rate functions were based on <span class="citation" data-cites="huxley_muscle_1957">Huxley (<a href="#ref-huxley_muscle_1957" role="doc-biblioref">1957</a>)</span>:</p>
+<p><span class="math display">\[
+f(x)=
+\begin{cases}
+f_1x, &amp; 0\leq x\leq h,\\
+0, &amp; \text{otherwise},
+\end{cases}
+\qquad
+g(x)=
+\begin{cases}
+g_2, &amp; x\leq 0,\\
+g_1x, &amp; \text{otherwise},
+\end{cases}
+\]</span></p>
+<p>where <span class="math inline">\(x\)</span> denotes the distance of an actin attachment site from the equilibrium position of the myosin sliding element and <span class="math inline">\(h\)</span> denotes the maximum axial displacement at which a myosin head can attach to an actin binding site. CE force depends on the first order moment of the distribution of attached cross-bridges:</p>
+<p><span class="math display">\[
+F_{CE} = C \int_{-\infty}^{\infty}x\,n(x)\,dx
+\]</span> where the constant <span class="math inline">\(C\)</span> was chosen such that the isometric steady-state distribution at optimum CE length and maximal active state yielded maximal isometric CE force.</p>
+<p>At optimum CE length and maximal active state, we optimised the rate parameters of the Huxley-type model by minimising the root-mean-square difference between its steady-state CE force–velocity relationship and that of the Hill-type model (see below). Following <span class="citation" data-cites="huxley_muscle_1957">Huxley (<a href="#ref-huxley_muscle_1957" role="doc-biblioref">1957</a>)</span>, we fixed the ratio <span class="math inline">\(g_1/f_1\)</span> at 0.23 and estimated <span class="math inline">\(f_1\)</span> and <span class="math inline">\(g_2\)</span>. This yielded <span class="math inline">\(f_1=806\ \mathrm{s}^{-1}\)</span>, <span class="math inline">\(g_1=185\ \mathrm{s}^{-1}\)</span>, and <span class="math inline">\(g_2=3819\ \mathrm{s}^{-1}\)</span>.</p>
+<p>The CE force–velocity relationship of our Hill-type model followed <span class="citation" data-cites="hill_heat_1938">Hill (<a href="#ref-hill_heat_1938" role="doc-biblioref">1938</a>)</span>: <span class="math inline">\(v_{CE}=b(F_{CE}-F_{isom})/(F_{CE}+a)\)</span>, where <span class="math inline">\(F_{isom}\)</span> is the CE length-dependent maximal isometric force. Consequently, CE shortening velocity at a given relative force (<span class="math inline">\(F_{CE}/F_{isom}\)</span>) depends on CE length, whereas it is independent of CE length in the present Huxley-type formulation. For an unbiased comparison, we made the normalised Hill-type CE force–velocity relationship independent of CE length, by scaling <span class="math inline">\(a\)</span> with the ratio of maximal isometric force at the current CE length to that at optimum CE length.</p>
+<div class="quarto-embed-nb-cell">
+<div id="cell-fig-m-hux-fv" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-display">
+<div id="fig-m-hux-fv" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-m-hux-fv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="preprint_files/figure-html/..-figures-all_figures-fig-m-hux-fv-output-1.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-m-hux-fv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: <strong>Rate functions of the Huxley-type model and resulting steady-state CE force–velocity relationship and Hill-type CE force–velocity relationship.</strong> The rate constants of the Huxley-type model were fitted to minimise the root-mean-square difference between the resulting steady-state CE force–velocity relationship and that of the Hill-type model. (A) Cross-bridge attachment rate (<span class="math inline">\(f(x)\)</span>, solid line) and detachment rate (<span class="math inline">\(g(x)\)</span>, dashed line), as functions of bond length <span class="math inline">\(x\)</span>. (B) Comparison of the steady-state CE force–velocity relationships of the Huxley-type model (orange dashed line) and the Hill-type model (black solid line).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<a class="quarto-notebook-link" id="nblink-1" href="../figures/all_figures.html#cell-fig-m-hux-fv">Source: Figures</a></div>
+</section>
+<section id="quick-release-simulations" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="quick-release-simulations"><span class="header-section-number">2.2</span> Quick-release simulations</h3>
+<p>We simulated quick-releases at ten initial MTC lengths spaced 1 mm (~7.6% of optimum CE length) apart, from an MTC length yielding very low isometric force to at most 3 mm beyond the MTC length yielding maximal isometric force, following <span class="citation" data-cites="reuvers_accuracy_2025">Reuvers and Kistemaker (<a href="#ref-reuvers_accuracy_2025" role="doc-biblioref">2025</a>)</span>. Each quick-release started with maximal stimulation at constant MTC length until steady state was reached, after which MTC length was decreased by 0.2 mm (200 µm). Both models had identical MTC length and stimulation over time as inputs.</p>
+<p>First, we imposed instantaneous quick-releases (i.e.&nbsp;an instantaneous decrease in MTC length). We calculated both the instantaneous CE length change and the total CE length change 10 ms after release onset. Second, to more closely resemble quick-release experiments <em>in situ</em> (which take approximately 10 ms using the commonly used Aurora Scientific 300C series motor; see <span class="citation" data-cites="reuvers_mechanical_2026">Reuvers et al. (<a href="#ref-reuvers_mechanical_2026" role="doc-biblioref">2026</a>)</span>), we imposed quick-releases lasting 10 ms, during which MTC length decreased at constant velocity. We calculated the change in CE length at the end of this 10-ms release.</p>
+</section>
+<section id="ce-length-change-in-response-to-an-instantaneous-quick-release" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="ce-length-change-in-response-to-an-instantaneous-quick-release"><span class="header-section-number">2.3</span> CE length change in response to an instantaneous quick-release</h3>
+<p>For the instantaneous quick-releases, we analytically calculated CE length change from the cross-bridge displacement required to maintain force equilibrium between CE, PEE and SEE (see <a href="#fig-m-theory" class="quarto-xref">Figure&nbsp;2</a>). <a href="#fig-m-theory" class="quarto-xref">Figure&nbsp;2</a>A shows the steady-state distribution for <span class="math inline">\(v_{CE}=0\)</span>: <span class="math inline">\(n_{SS}=f_1/(f_1+g_1)\)</span>. From <a href="#fig-m-theory" class="quarto-xref">Figure&nbsp;2</a>B it can be readily observed that CE force before the quick-release is proportional to:</p>
+<p><span class="math display">\[
+F_{CE}^{QR-}\propto\frac{1}{2}n_{SS}h^2
+\]</span></p>
+<p>During an instantaneous quick-release, cross-bridge attachment and detachment cannot occur because these processes have finite rates. Therefore, the distribution retains its shape but shifts by <span class="math inline">\(\Delta x\)</span> (<a href="#fig-m-theory" class="quarto-xref">Figure&nbsp;2</a>C) to maintain force equilibrium. Adding the positive (<span class="math inline">\(x&gt;0\)</span>) and negative (<span class="math inline">\(x&lt;0\)</span>) force contributions from attached cross-bridges (see <a href="#fig-m-theory" class="quarto-xref">Figure&nbsp;2</a>D) gives:</p>
+<p><span class="math display">\[
+F_{CE}^{QR+}\propto\frac{1}{2}n_{SS}\left[(h+\Delta x)^2-(\Delta x)^2\right]
+\]</span></p>
+<p>Cross-bridge displacement <span class="math inline">\(\Delta x\)</span> is related to CE length change (<span class="math inline">\(\Delta L_{CE}\)</span>) by:</p>
+<p><span class="math display">\[
+\Delta x=\frac{\Delta L_{CE}s_{opt}}{2L_{CE}^{opt}}
+\]</span> where <span class="math inline">\(L_{CE}^{opt}\)</span> and <span class="math inline">\(s_{opt}\)</span> are optimum CE and sarcomere lengths, respectively.</p>
+<p>For the prescribed MTC length change, we used Newton’s method to find <span class="math inline">\(\Delta L_{CE}\)</span> such that the sum of CE and PEE forces equalled SEE force after the quick-release: <span class="math inline">\(F_{CE}^{QR+}+F_{PEE}^{QR+}=F_{SEE}^{QR+}\)</span>.</p>
+<div class="quarto-embed-nb-cell">
+<div id="cell-fig-m-theory" class="cell" data-execution_count="3">
+<div class="cell-output cell-output-display">
+<div id="fig-m-theory" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-m-theory-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="preprint_files/figure-html/..-figures-all_figures-fig-m-theory-output-1.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-m-theory-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: <strong>Schematic representation of the cross-bridge distribution and cross-bridge force immediately before and after an instantaneous quick-release.</strong> A) Steady-state cross-bridge distribution at maximal isometric CE force, with attached cross-bridges distributed over the range <span class="math inline">\(0 \leq x \leq h\)</span>. B) The force exerted by an attached cross-bridge increases linearly with its displacement <span class="math inline">\(x\)</span>; the total CE force is proportional to the area under the curve. C) Due to the quick-release, the cross-bridge distribution shifts instantaneously by <span class="math inline">\(\Delta x\)</span>. D) This results in a decrease in total CE force, which corresponds to the signed area under the curve.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="results" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="results"><span class="header-section-number">3</span> Results</h2>
+<p>For instantaneous quick-releases of 200 µm, CE length decreased instantaneously by 12.6 ± 2.4 µm in the Huxley-type model (see <a href="#tbl-r-results" class="quarto-xref">Table&nbsp;1</a>). Its variation across initial MTC lengths reflects the relative stiffness of CE and SEE (see Supplementary Material). For a given initial CE length, the instantaneous decrease in CE length relative to the imposed MTC shortening was approximately constant across release amplitudes (see Supplementary Material). As explained before, CE length did not change instantaneously in the Hill-type model (but resulted in an instantaneous change in CE velocity). Subsequent CE shortening velocity was lower in the Huxley-type model than in the Hill-type model, reducing the between-model difference in CE length change (<a href="#fig-r-lce" class="quarto-xref">Figure&nbsp;3</a>). Nevertheless, 10 ms after the release, the decrease in CE length remained greater in the Huxley-type model than in the Hill-type model (84.6 ± 7.7 vs.&nbsp;78.7 ± 9.2 µm; <a href="#tbl-r-results" class="quarto-xref">Table&nbsp;1</a>). For the Hill-type and Huxley-type model, the decrease in CE length represented 39.3% and 42.3% of the imposed decrease in MTC length, respectively.</p>
+<div class="quarto-embed-nb-cell">
+<div id="cell-fig-r-lce" class="cell" data-execution_count="4">
+<div class="cell-output cell-output-display">
+<div id="fig-r-lce" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-r-lce-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="preprint_files/figure-html/..-figures-all_figures-fig-r-lce-output-1.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-r-lce-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: <strong>CE length changes and CE force in response to instantaneous and 10-ms duration quick-releases.</strong> The imposed 200-µm MTC shortening is shown at the top. A, B) CE length changes relative to CE length immediately before release onset (12.9 mm; 98% optimum CE length). C, D) CE force. Predictions of the Hill-type and Huxley-type MTC models are shown by the solid black and dashed orange lines, respectively.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>For quick-releases of 200 µm with a duration of 10 ms, the decrease in CE length was also greater in the Huxley-type model than in the Hill-type model across all initial MTC lengths (50.5 ± 7.0 vs.&nbsp;42.3 ± 6.6 µm; <a href="#tbl-r-results" class="quarto-xref">Table&nbsp;1</a>). For the Hill-type and Huxley-type model, the decrease in CE length represented 25.2% and 21.1% of the imposed decrease in MTC length, respectively.</p>
+<p>Both models predicted a smaller decrease in CE length during 10-ms quick-releases than during the first 10 ms following an instantaneous quick-release. During 10-ms quick-releases, CE force decreased gradually, whereas CE force decreased instantaneously for instantaneous quick-releases, resulting in higher CE shortening velocities early in the response.</p>
+<div class="quarto-embed-nb-cell">
+<div class="cell" data-tbl-pos="H">
+<div id="tbl-r-results" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-pos="H">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-r-results-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Predicted decrease in CE length for various quick-releases. Initial CE lengths refer to CE length before release and are similar for both protocols. A decrease in CE length is reported as a positive magnitude. For reference, optimum CE length was 13.2 mm.
+</figcaption>
+<div aria-describedby="tbl-r-results-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output cell-output-display">
+<div id="klsrinfvdu" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>
+#klsrinfvdu table {
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', 'Fira Sans', 'Droid Sans', Arial, sans-serif;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+
+#klsrinfvdu thead, tbody, tfoot, tr, td, th { border-style: none; }
+ tr { background-color: transparent; }
+#klsrinfvdu p { margin: 0; padding: 0; }
+ #klsrinfvdu .gt_table { display: table; border-collapse: collapse; line-height: normal; margin-left: auto; margin-right: auto; color: #333333; font-size: 16px; font-weight: normal; font-style: normal; background-color: #FFFFFF; width: auto; border-top-style: solid; border-top-width: 2px; border-top-color: #A8A8A8; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #A8A8A8; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; }
+ #klsrinfvdu .gt_caption { padding-top: 4px; padding-bottom: 4px; }
+ #klsrinfvdu .gt_title { color: #333333; font-size: 125%; font-weight: initial; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; border-bottom-color: #FFFFFF; border-bottom-width: 0; }
+ #klsrinfvdu .gt_subtitle { color: #333333; font-size: 85%; font-weight: initial; padding-top: 3px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; border-top-color: #FFFFFF; border-top-width: 0; }
+ #klsrinfvdu .gt_heading { background-color: #FFFFFF; text-align: center; border-bottom-color: #FFFFFF; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #klsrinfvdu .gt_bottom_border { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #klsrinfvdu .gt_col_headings { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #klsrinfvdu .gt_col_heading { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; overflow-x: hidden; }
+ #klsrinfvdu .gt_column_spanner_outer { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; padding-top: 0; padding-bottom: 0; padding-left: 4px; padding-right: 4px; }
+ #klsrinfvdu .gt_column_spanner_outer:first-child { padding-left: 0; }
+ #klsrinfvdu .gt_column_spanner_outer:last-child { padding-right: 0; }
+ #klsrinfvdu .gt_column_spanner { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; overflow-x: hidden; display: inline-block; width: 100%; }
+ #klsrinfvdu .gt_spanner_row { border-bottom-style: hidden; }
+ #klsrinfvdu .gt_group_heading { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; text-align: left; }
+ #klsrinfvdu .gt_empty_group_heading { padding: 0.5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: middle; }
+ #klsrinfvdu .gt_from_md> :first-child { margin-top: 0; }
+ #klsrinfvdu .gt_from_md> :last-child { margin-bottom: 0; }
+ #klsrinfvdu .gt_row { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; margin: 10px; border-top-style: solid; border-top-width: 1px; border-top-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; overflow-x: hidden; }
+ #klsrinfvdu .gt_stub { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; }
+ #klsrinfvdu .gt_indent_1 { text-indent: 5px; }
+ #klsrinfvdu .gt_indent_2 { text-indent: calc(5px * 2); }
+ #klsrinfvdu .gt_indent_3 { text-indent: calc(5px * 3); }
+ #klsrinfvdu .gt_indent_4 { text-indent: calc(5px * 4); }
+ #klsrinfvdu .gt_indent_5 { text-indent: calc(5px * 5); }
+ #klsrinfvdu .gt_stub_row_group { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; vertical-align: top; }
+ #klsrinfvdu .gt_row_group_first td { border-top-width: 2px; }
+ #klsrinfvdu .gt_row_group_first th { border-top-width: 2px; }
+ #klsrinfvdu .gt_striped { color: #333333; background-color: #F4F4F4; }
+ #klsrinfvdu .gt_table_body { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #klsrinfvdu .gt_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #klsrinfvdu .gt_first_summary_row { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; }
+ #klsrinfvdu .gt_last_summary_row_top { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #klsrinfvdu .gt_grand_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #klsrinfvdu .gt_first_grand_summary_row_bottom { border-top-style: double; border-top-width: 6px; border-top-color: #D3D3D3; }
+ #klsrinfvdu .gt_last_grand_summary_row_top { border-bottom-style: double; border-bottom-width: 6px; border-bottom-color: #D3D3D3; }
+ #klsrinfvdu .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #klsrinfvdu .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #klsrinfvdu .gt_left { text-align: left; }
+ #klsrinfvdu .gt_center { text-align: center; }
+ #klsrinfvdu .gt_right { text-align: right; font-variant-numeric: tabular-nums; }
+ #klsrinfvdu .gt_font_normal { font-weight: normal; }
+ #klsrinfvdu .gt_font_bold { font-weight: bold; }
+ #klsrinfvdu .gt_font_italic { font-style: italic; }
+ #klsrinfvdu .gt_super { font-size: 65%; }
+ #klsrinfvdu .gt_footnotes { color: font-color(#FFFFFF); background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #klsrinfvdu .gt_footnote { margin: 0px; font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; }
+ #klsrinfvdu .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #klsrinfvdu .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #klsrinfvdu .gt_footnote_marks { font-size: 75%; vertical-align: 0.4em; position: initial; }
+ #klsrinfvdu .gt_asterisk { font-size: 100%; vertical-align: 0; }
+ 
+</style>
+
+<table class="gt_table cell caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
+<thead>
+<tr class="gt_col_headings header">
+<th id="Outcome" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col"></th>
+<th id="Model" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Model</th>
+<th id="QR01" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR01</th>
+<th id="QR02" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR02</th>
+<th id="QR03" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR03</th>
+<th id="QR04" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR04</th>
+<th id="QR05" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR05</th>
+<th id="QR06" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR06</th>
+<th id="QR07" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR07</th>
+<th id="QR08" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR08</th>
+<th id="QR09" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR09</th>
+<th id="QR10" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">QR10</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="gt_group_heading_row odd">
+<th colspan="12" class="gt_group_heading" data-quarto-table-cell-role="th" style="font-style: italic">Initial CE length</th>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left">CE length [mm]</td>
+<td class="gt_row gt_left"></td>
+<td class="gt_row gt_center">16.0</td>
+<td class="gt_row gt_center">15.0</td>
+<td class="gt_row gt_center">13.9</td>
+<td class="gt_row gt_center">12.9</td>
+<td class="gt_row gt_center">12.0</td>
+<td class="gt_row gt_center">11.0</td>
+<td class="gt_row gt_center">10.1</td>
+<td class="gt_row gt_center">9.3</td>
+<td class="gt_row gt_center">8.5</td>
+<td class="gt_row gt_center">7.7</td>
+</tr>
+<tr class="gt_group_heading_row odd">
+<th colspan="12" class="gt_group_heading" data-quarto-table-cell-role="th" style="font-style: italic">Instantaneous quick-release</th>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left">Instantaneous decrease in CE length [µm]</td>
+<td class="gt_row gt_left">Hill</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+<td class="gt_row gt_center">0.0</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left">Instantaneous decrease in CE length [µm]</td>
+<td class="gt_row gt_left">Huxley</td>
+<td class="gt_row gt_center">12.3</td>
+<td class="gt_row gt_center">11.3</td>
+<td class="gt_row gt_center">10.9</td>
+<td class="gt_row gt_center">10.8</td>
+<td class="gt_row gt_center">11.0</td>
+<td class="gt_row gt_center">11.4</td>
+<td class="gt_row gt_center">12.1</td>
+<td class="gt_row gt_center">13.3</td>
+<td class="gt_row gt_center">15.0</td>
+<td class="gt_row gt_center">18.2</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left">Total decrease in CE length over 10 ms [µm]</td>
+<td class="gt_row gt_left">Hill</td>
+<td class="gt_row gt_center">80.9</td>
+<td class="gt_row gt_center">74.2</td>
+<td class="gt_row gt_center">71.6</td>
+<td class="gt_row gt_center">70.7</td>
+<td class="gt_row gt_center">71.2</td>
+<td class="gt_row gt_center">73.0</td>
+<td class="gt_row gt_center">76.3</td>
+<td class="gt_row gt_center">81.4</td>
+<td class="gt_row gt_center">88.8</td>
+<td class="gt_row gt_center">99.0</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left">Total decrease in CE length over 10 ms [µm]</td>
+<td class="gt_row gt_left">Huxley</td>
+<td class="gt_row gt_center">87.4</td>
+<td class="gt_row gt_center">81.3</td>
+<td class="gt_row gt_center">78.8</td>
+<td class="gt_row gt_center">77.8</td>
+<td class="gt_row gt_center">78.0</td>
+<td class="gt_row gt_center">79.5</td>
+<td class="gt_row gt_center">82.4</td>
+<td class="gt_row gt_center">86.8</td>
+<td class="gt_row gt_center">93.1</td>
+<td class="gt_row gt_center">101.2</td>
+</tr>
+<tr class="gt_group_heading_row even">
+<th colspan="12" class="gt_group_heading" data-quarto-table-cell-role="th" style="font-style: italic">10-ms quick-release</th>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left">Total decrease in CE length over 10 ms [µm]</td>
+<td class="gt_row gt_left">Hill</td>
+<td class="gt_row gt_center">42.5</td>
+<td class="gt_row gt_center">38.8</td>
+<td class="gt_row gt_center">37.3</td>
+<td class="gt_row gt_center">37.0</td>
+<td class="gt_row gt_center">37.4</td>
+<td class="gt_row gt_center">38.6</td>
+<td class="gt_row gt_center">40.7</td>
+<td class="gt_row gt_center">44.0</td>
+<td class="gt_row gt_center">49.1</td>
+<td class="gt_row gt_center">57.5</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left">Total decrease in CE length over 10 ms [µm]</td>
+<td class="gt_row gt_left">Huxley</td>
+<td class="gt_row gt_center">50.8</td>
+<td class="gt_row gt_center">46.8</td>
+<td class="gt_row gt_center">45.3</td>
+<td class="gt_row gt_center">44.8</td>
+<td class="gt_row gt_center">45.2</td>
+<td class="gt_row gt_center">46.4</td>
+<td class="gt_row gt_center">48.7</td>
+<td class="gt_row gt_center">52.3</td>
+<td class="gt_row gt_center">57.9</td>
+<td class="gt_row gt_center">66.7</td>
+</tr>
+</tbody>
+</table>
+
+
+</div>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<a class="quarto-notebook-link" id="nblink-2" href="../tables/all_tables.html#cell-tbl-r-results">Source: Tables</a></div>
+</section>
+<section id="discussion" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="discussion"><span class="header-section-number">4</span> Discussion</h2>
+<p>In this study, we showed that Hill-type and cross-bridge muscle models differ fundamentally in their response to quick-releases, even when the steady-state concentric CE force–velocity relationships are closely matched. An instantaneous quick-release results in an instantaneous decrease in CE length in a cross-bridge model, but not in a Hill-type model. Our simulations quantified the instantaneous decrease in CE length and the subsequent decrease in CE length over the following 10 ms, showing that the greater instantaneous decrease in the cross-bridge model was partly offset by greater subsequent CE shortening in the Hill-type model (<a href="#fig-r-lce" class="quarto-xref">Figure&nbsp;3</a>).</p>
+<p>The instantaneous decrease in CE length predicted by our cross-bridge model reflects the elasticity of attached cross-bridges. This response is consistent with the immediate decrease in force following rapid muscle fibre shortening <span class="citation" data-cites="huxley_proposed_1971 ford_tension_1977">(<a href="#ref-huxley_proposed_1971" role="doc-biblioref">Huxley and Simmons 1971</a>; <a href="#ref-ford_tension_1977" role="doc-biblioref">Ford et al. 1977</a>)</span> and the immediate decrease in muscle fibre length following a rapid force decrease <span class="citation" data-cites="piazzesi_size_2002">(<a href="#ref-piazzesi_size_2002" role="doc-biblioref">Piazzesi et al. 2002</a>)</span>. Subsequent transient responses have partly been attributed to structural changes in attached cross-bridges <span class="citation" data-cites="huxley_proposed_1971 piazzesi_cross-bridge_1995 piazzesi_size_2002">(<a href="#ref-huxley_proposed_1971" role="doc-biblioref">Huxley and Simmons 1971</a>; <a href="#ref-piazzesi_cross-bridge_1995" role="doc-biblioref">Piazzesi and Lombardi 1995</a>; <a href="#ref-piazzesi_size_2002" role="doc-biblioref">Piazzesi et al. 2002</a>)</span>, which our two-state model does not represent. However, our aim was to illustrate the fundamental difference in the CE behaviour during quick-releases between cross-bridge and Hill-type models. In this regard, it should be noted that the instantaneous CE length change in response to an instantaneous change in CE force is a general feature of any cross-bridge model in which force arises from a distribution of elastic, attached cross-bridges whose state transitions occur at finite rates. This contrasts with Hill-type models, in which CE length change is obtained by integrating CE velocity over time and therefore cannot occur instantaneously. The difference between cross-bridge and Hill-type models also affects the response in the opposite direction, where cross-bridge elasticity contributes to short-range stiffness during stretch <span class="citation" data-cites="campbell_thixotropic_2000 campbell_history-dependent_2002 hill_tension_1968 rack_short_1974">(e.g. <a href="#ref-campbell_thixotropic_2000" role="doc-biblioref">Campbell and Moss 2000</a>, <a href="#ref-campbell_history-dependent_2002" role="doc-biblioref">2002</a>; <a href="#ref-hill_tension_1968" role="doc-biblioref">Hill 1968</a>; <a href="#ref-rack_short_1974" role="doc-biblioref">Rack and Westbury 1974</a>)</span>. It is therefore no surprise that predictions derived from conventional Hill-type models differ from the experimentally measured initial force response to stretch <span class="citation" data-cites="van_der_zee_cross-bridge_2026">(<a href="#ref-van_der_zee_cross-bridge_2026" role="doc-biblioref"><span class="nocase">van der Zee et al.</span> 2026</a>)</span>. Thus, cross-bridge elasticity provides a common explanation for the immediate CE responses to both rapid shortening and rapid stretch that are not captured by Hill-type formulations. We note that during slower length changes, such as the stretch–shortening cycles occurring during everyday locomotion, these transient responses play a minor role, and differences between Hill-type and Huxley-type models are small <span class="citation" data-cites="lemaire_comparison_2016">(<a href="#ref-lemaire_comparison_2016" role="doc-biblioref"><span class="nocase">Lemaire et al.</span> 2016</a>)</span>.</p>
+<p>Note that, to ensure an unbiased comparison between the models, we scaled the Hill parameter <span class="math inline">\(a\)</span> both above and below optimum CE length, such that (maximum) shortening velocity was not affected by CE length. This scaling is commonly applied above optimum CE length based on experimental findings <span class="citation" data-cites="gordon_variation_1966">(e.g. <a href="#ref-gordon_variation_1966" role="doc-biblioref">Gordon et al. 1966</a>)</span>, but not below optimum CE length, where shortening velocity decreases with decreasing length <span class="citation" data-cites="bahler_dynamic_1968 matsumoto_validity_1967">(<a href="#ref-bahler_dynamic_1968" role="doc-biblioref">Bahler et al. 1968</a>; <a href="#ref-matsumoto_validity_1967" role="doc-biblioref">Matsumoto 1967</a>)</span>. To our knowledge, this CE length dependence of CE shortening velocity (below optimum CE length) is generally not incorporated in cross-bridge models. This warrants further investigation, especially in light of recent developments in cross-bridge modelling <span class="citation" data-cites="van_der_zee_cross-bridge_2026">(e.g. <a href="#ref-van_der_zee_cross-bridge_2026" role="doc-biblioref"><span class="nocase">van der Zee et al.</span> 2026</a>)</span>.</p>
+<p>Our findings distinguish two aspects of quick-release experiments: the instantaneous CE response and subsequent CE shortening over a finite time interval. In our simulations, subsequent CE shortening over 10 ms substantially exceeded the instantaneous decrease in CE length. The implications of the differences between Hill-type and cross-bridge models in their responses to quick-releases therefore depend on which aspect of the quick-release is investigated.</p>
+<div style="page-break-after: always;"></div>
+<div class="appendix">
+<section id="acknowledgements" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="acknowledgements">Acknowledgements</h2>
+<p>We thank the anonymous reviewers of <span class="citation" data-cites="reuvers_accuracy_2025">Reuvers and Kistemaker (<a href="#ref-reuvers_accuracy_2025" role="doc-biblioref">2025</a>)</span> for their feedback, which contributed to the motivation for this study.</p>
+</section>
+<section id="funding" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="funding">Funding</h2>
+<p>This work was funded by The Dutch Research Council (NWO) [21728 to D.A.K.].</p>
+</section>
+<section id="data-and-resource-availability" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="data-and-resource-availability">Data and resource availability</h2>
+<p>All data, code, and materials used in this study are openly available:</p>
+<ul>
+<li><p><strong>GitHub repository:</strong> All raw data, processed data, and analysis code are hosted on GitHub at <a href="https://github.com/edwinreuvers/qr-hill-vs-cb" class="uri">https://github.com/edwinreuvers/qr-hill-vs-cb</a>.</p></li>
+<li><p><strong>Reproducible analysis website:</strong> Full analysis pipeline — including data, analysis code, and figure/table generation — is available at <a href="https://edwinreuvers.github.io/publications/qr-hill-vs-cb" class="uri">https://edwinreuvers.github.io/publications/qr-hill-vs-cb</a>.</p></li>
+</ul>
+</section>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="references" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-allen_mechanical_2022" class="csl-entry" role="listitem">
+Allen, P. D., and J. K. Barclay. 2022. <span>“The <span>Mechanical Properties</span> of in <span>Situ Canine Skeletal Muscle</span>.”</span> <em>Frontiers in Physiology</em> Volume 13 - 2022.
+</div>
+<div id="ref-bahler_dynamic_1968" class="csl-entry" role="listitem">
+Bahler, Alan S., John T. Fales, and Kenneth L. Zierler. 1968. <span>“The <span>Dynamic Properties</span> of <span>Mammalian Skeletal Muscle</span>.”</span> <em>Journal of General Physiology</em> 51 (3): 369–84. <a href="https://doi.org/10.1085/jgp.51.3.369">https://doi.org/10.1085/jgp.51.3.369</a>.
+</div>
+<div id="ref-bahler_series_1967" class="csl-entry" role="listitem">
+Bahler, AS. 1967. <span>“Series Elastic Component of Mammalian Skeletal Muscle.”</span> <em>American Journal of Physiology-Legacy Content</em> 213 (6): 1560–64. <a href="https://doi.org/10.1152/ajplegacy.1967.213.6.1560">https://doi.org/10.1152/ajplegacy.1967.213.6.1560</a>.
+</div>
+<div id="ref-blange_elasticity_1972" class="csl-entry" role="listitem">
+Blangé, Tugendhold, John M. Karemaker, and August E. J. L. Kramer. 1972. <span>“Elasticity as an Expression of Cross-Bridge Activity in Rat Muscle.”</span> <em>Pflügers Archiv</em> 336 (4): 277–88. <a href="https://doi.org/10.1007/BF00586953">https://doi.org/10.1007/BF00586953</a>.
+</div>
+<div id="ref-blumel_determining_2012" class="csl-entry" role="listitem">
+Blümel, Marcus, Scott L. Hooper, Christoph Guschlbauerc, William E. White, and Ansgar Büschges. 2012. <span>“Determining All Parameters Necessary to Build <span>Hill</span>-Type Muscle Models from Experiments on Single Muscles.”</span> <em>Biological Cybernetics</em> 106 (10): 543–58. <a href="https://doi.org/10.1007/s00422-012-0531-5">https://doi.org/10.1007/s00422-012-0531-5</a>.
+</div>
+<div id="ref-campbell_thixotropic_2000" class="csl-entry" role="listitem">
+Campbell, Kenneth S., and Richard L. Moss. 2000. <span>“A Thixotropic Effect in Contracting Rabbit Psoas Muscle: Prior Movement Reduces the Initial Tension Response to Stretch.”</span> <em>The Journal of Physiology</em> 525 (2): 531–48. <a href="https://doi.org/10.1111/j.1469-7793.2000.00531.x">https://doi.org/10.1111/j.1469-7793.2000.00531.x</a>.
+</div>
+<div id="ref-campbell_history-dependent_2002" class="csl-entry" role="listitem">
+Campbell, Kenneth S., and Richard L. Moss. 2002. <span>“History-<span>Dependent Mechanical Properties</span> of <span>Permeabilized Rat Soleus Muscle Fibers</span>.”</span> <em>Biophysical Journal</em> 82 (2): 929–43. <a href="https://doi.org/10.1016/S0006-3495(02)75454-4">https://doi.org/10.1016/S0006-3495(02)75454-4</a>.
+</div>
+<div id="ref-cavagna_series_1970" class="csl-entry" role="listitem">
+Cavagna, Giovanni A. 1970. <span>“The Series Elastic Component of Frog Gastrocnemius.”</span> <em>The Journal of Physiology</em> 206 (2): 257–62. <a href="https://doi.org/10.1113/jphysiol.1970.sp009011">https://doi.org/10.1113/jphysiol.1970.sp009011</a>.
+</div>
+<div id="ref-ettema_properties_1989" class="csl-entry" role="listitem">
+Ettema, Gertjan J. C., and Peter A. Huijing. 1989. <span>“Properties of the Tendinous Structures and Series Elastic Component of <span>EDL</span> Muscle-Tendon Complex of the Rat.”</span> <em>Journal of Biomechanics</em> 22 (11): 1209–15. <a href="https://doi.org/10.1016/0021-9290(89)90223-6">https://doi.org/10.1016/0021-9290(89)90223-6</a>.
+</div>
+<div id="ref-ford_tension_1977" class="csl-entry" role="listitem">
+Ford, L. E., A. F. Huxley, and R. M. Simmons. 1977. <span>“Tension Responses to Sudden Length Change in Stimulated Frog Muscle Fibres Near Slack Length.”</span> <em>The Journal of Physiology</em> 269 (2): 441–515. <a href="https://doi.org/10.1113/jphysiol.1977.sp011911">https://doi.org/10.1113/jphysiol.1977.sp011911</a>.
+</div>
+<div id="ref-gordon_variation_1966" class="csl-entry" role="listitem">
+Gordon, A. M., A. F. Huxley, and F. J. Julian. 1966. <span>“The Variation in Isometric Tension with Sarcomere Length in Vertebrate Muscle Fibres.”</span> <em>The Journal of Physiology</em> 184 (1): 170–92. <a href="https://doi.org/10.1113/jphysiol.1966.sp007909">https://doi.org/10.1113/jphysiol.1966.sp007909</a>.
+</div>
+<div id="ref-hill_heat_1938" class="csl-entry" role="listitem">
+Hill, Archibald Vivian. 1938. <span>“The Heat of Shortening and the Dynamic Constants of Muscle.”</span> <em>Proceedings of the Royal Society of London. B. Biological Sciences</em> 126 (843): 136–95. <a href="https://doi.org/10.1098/rspb.1938.0050">https://doi.org/10.1098/rspb.1938.0050</a>.
+</div>
+<div id="ref-hill_series_1950" class="csl-entry" role="listitem">
+Hill, Archibald Vivian. 1950. <span>“The Series Elastic Componet of Muscle.”</span> <em>Proceedings of the Royal Society of London. B. Biological Sciences</em> 137 (887): 273–80. <a href="https://doi.org/10.1098/rspb.1950.0035">https://doi.org/10.1098/rspb.1950.0035</a>.
+</div>
+<div id="ref-hill_tension_1968" class="csl-entry" role="listitem">
+Hill, D. K. 1968. <span>“Tension Due to Interaction Between the Sliding Filaments in Resting Striated Muscle. The Effect of Stimulation.”</span> <em>The Journal of Physiology</em> 199 (3): 637–84. <a href="https://doi.org/10.1113/jphysiol.1968.sp008672">https://doi.org/10.1113/jphysiol.1968.sp008672</a>.
+</div>
+<div id="ref-hof_vivo_1998" class="csl-entry" role="listitem">
+Hof, A. L. 1998. <span>“In Vivo Measurement of the Series Elasticity Release Curve of Human Triceps Surae Muscle.”</span> <em>Journal of Biomechanics</em> 31 (9): 793–800. <a href="https://doi.org/10.1016/S0021-9290(98)00062-1">https://doi.org/10.1016/S0021-9290(98)00062-1</a>.
+</div>
+<div id="ref-huxley_muscle_1957" class="csl-entry" role="listitem">
+Huxley, A. F. 1957. <span>“Muscle <span>Structure</span> and <span>Theories</span> of <span>Contraction</span>.”</span> <em>Progress in Biophysics and Biophysical Chemistry</em> 7 (January): 255–318. <a href="https://doi.org/10.1016/S0096-4174(18)30128-8">https://doi.org/10.1016/S0096-4174(18)30128-8</a>.
+</div>
+<div id="ref-huxley_proposed_1971" class="csl-entry" role="listitem">
+Huxley, A. F., and R. M. Simmons. 1971. <span>“Proposed <span>Mechanism</span> of <span>Force Generation</span> in <span>Striated Muscle</span>.”</span> <em>Nature</em> 233 (5321): 533–38. <a href="https://doi.org/10.1038/233533a0">https://doi.org/10.1038/233533a0</a>.
+</div>
+<div id="ref-jewell_analysis_1958" class="csl-entry" role="listitem">
+Jewell, B. R., and D. R. Wilkie. 1958. <span>“An Analysis of the Mechanical Components in Frog’s Striated Muscle.”</span> <em>The Journal of Physiology</em> 143 (3): 515–40. <a href="https://doi.org/10.1113/jphysiol.1958.sp006075">https://doi.org/10.1113/jphysiol.1958.sp006075</a>.
+</div>
+<div id="ref-joyce_isotonic_1969" class="csl-entry" role="listitem">
+Joyce, G. C., and P. M. H. Rack. 1969. <span>“Isotonic Lengthening and Shortening Movements of Cat Soleus Muscle.”</span> <em>The Journal of Physiology</em> 204 (2): 475–91. <a href="https://doi.org/10.1113/jphysiol.1969.sp008925">https://doi.org/10.1113/jphysiol.1969.sp008925</a>.
+</div>
+<div id="ref-kistemaker_vivo_2011" class="csl-entry" role="listitem">
+Kistemaker, Dinant A., and Leonard A. Rozendaal. 2011. <span>“In <span>Vivo Dynamics</span> of the <span>Musculoskeletal System Cannot Be Adequately Described Using</span> a <span>Stiffness-Damping-Inertia Model</span>.”</span> <em>PLOS ONE</em> 6 (5): e19568. <a href="https://doi.org/10.1371/journal.pone.0019568">https://doi.org/10.1371/journal.pone.0019568</a>.
+</div>
+<div id="ref-lemaire_comparison_2016" class="csl-entry" role="listitem">
+<span class="nocase">Lemaire, Koen K., Guus C. Baan, Richard T. Jaspers, and Arthur J. van Soest</span>. 2016. <span>“Comparison of the Validity of <span>Hill</span> and <span>Huxley</span> Muscle–Tendon Complex Models Using Experimental Data Obtained from Rat m. Soleus in Situ.”</span> <em>Journal of Experimental Biology</em> 219 (14): 2228–28. <a href="https://doi.org/10.1242/jeb.144394">https://doi.org/10.1242/jeb.144394</a>.
+</div>
+<div id="ref-matsumoto_validity_1967" class="csl-entry" role="listitem">
+Matsumoto, Yorimi. 1967. <span>“Validity of the <span>Force-Velocity Relation</span> for <span>Muscle Contraction</span> in the <span>Length Region</span>, $l \Leq l_0$.”</span> <em>Journal of General Physiology</em> 50 (5): 1125–37. <a href="https://doi.org/10.1085/jgp.50.5.1125">https://doi.org/10.1085/jgp.50.5.1125</a>.
+</div>
+<div id="ref-piazzesi_size_2002" class="csl-entry" role="listitem">
+Piazzesi, Gabriella, Leonardo Lucii, and Vincenzo Lombardi. 2002. <span>“The Size and the Speed of the Working Stroke of Muscle Myosin and Its Dependence on the Force.”</span> <em>The Journal of Physiology</em> 545 (1): 145–51. <a href="https://doi.org/10.1113/jphysiol.2002.028969">https://doi.org/10.1113/jphysiol.2002.028969</a>.
+</div>
+<div id="ref-piazzesi_cross-bridge_1995" class="csl-entry" role="listitem">
+Piazzesi, G., and V. Lombardi. 1995. <span>“A Cross-Bridge Model That Is Able to Explain Mechanical and Energetic Properties of Shortening Muscle.”</span> <em>Biophysical Journal</em> 68 (5): 1966–79. <a href="https://doi.org/10.1016/S0006-3495(95)80374-7">https://doi.org/10.1016/S0006-3495(95)80374-7</a>.
+</div>
+<div id="ref-rack_short_1974" class="csl-entry" role="listitem">
+Rack, Peter M. H., and D. R. Westbury. 1974. <span>“The Short Range Stiffness of Active Mammalian Muscle and Its Effect on Mechanical Properties.”</span> <em>The Journal of Physiology</em> 240 (2): 331–50. <a href="https://doi.org/10.1113/jphysiol.1974.sp010613">https://doi.org/10.1113/jphysiol.1974.sp010613</a>.
+</div>
+<div id="ref-reuvers_accuracy_2025" class="csl-entry" role="listitem">
+Reuvers, Edwin D. H. M, and Dinant A. Kistemaker. 2025. <em>Accuracy of Experimentally Estimated Muscle Properties: <span>Evaluation</span> and Improvement Using a Newly Developed Toolbox</em>. biorXiv. <a href="https://doi.org/10.1101/2025.09.29.678508">https://doi.org/10.1101/2025.09.29.678508</a>.
+</div>
+<div id="ref-reuvers_mechanical_2026" class="csl-entry" role="listitem">
+Reuvers, Edwin D. H. M., Huub Maas, Wendy Noort, Maarten F. Bobbert, and Dinant A. Kistemaker. 2026. <span>“Mechanical Power Output During Stretch–Shortening Cycles of Rat Medial Gastrocnemius Muscle: <span>Influence</span> of Various Muscle Length Trajectories.”</span> <em>PLOS Computational Biology</em> 22 (8): e1014587. <a href="https://doi.org/10.1371/journal.pcbi.1014587">https://doi.org/10.1371/journal.pcbi.1014587</a>.
+</div>
+<div id="ref-van_der_zee_cross-bridge_2026" class="csl-entry" role="listitem">
+<span class="nocase">van der Zee, Tim J., Surabhi N. Simha, Gregory N. Milburn, Kenneth S. Campbell, Lena H. Ting, and Friedl De Groote</span>. 2026. <span>“Cross-Bridge Model for Predicting Muscle Short-Range Stiffness During Movement.”</span> <em>PLOS Computational Biology</em> 22 (9): e1014748. <a href="https://doi.org/10.1371/journal.pcbi.1014748">https://doi.org/10.1371/journal.pcbi.1014748</a>.
+</div>
+<div id="ref-wells_comparison_1965" class="csl-entry" role="listitem">
+Wells, J. B. 1965. <span>“Comparison of Mechanical Properties Between Slow and Fast Mammalian Muscles.”</span> <em>The Journal of Physiology</em> 178 (2): 252–69. <a href="https://doi.org/10.1113/jphysiol.1965.sp007626">https://doi.org/10.1113/jphysiol.1965.sp007626</a>.
+</div>
+<div id="ref-wilkie_relation_1949" class="csl-entry" role="listitem">
+Wilkie, D. R. 1949. <span>“The Relation Between Force and Velocity in Human Muscle.”</span> <em>The Journal of Physiology</em> 110 (3-4): 249–80. <a href="https://doi.org/10.1113/jphysiol.1949.sp004437">https://doi.org/10.1113/jphysiol.1949.sp004437</a>.
+</div>
+<div id="ref-woittiez_multipurpose_1987" class="csl-entry" role="listitem">
+<span class="nocase">Woittiez, R. D., C. Brand, A. de Haan, et al.</span> 1987. <span>“A Multipurpose Muscle Ergometer.”</span> <em>Journal of Biomechanics</em> 20 (2): 215–18. <a href="https://doi.org/10.1016/0021-9290(87)90312-5">https://doi.org/10.1016/0021-9290(87)90312-5</a>.
+</div>
+<div id="ref-zahalak_distribution-moment_1981" class="csl-entry" role="listitem">
+Zahalak, George Ireneus. 1981. <span>“A Distribution-Moment Approximation for Kinetic Theories of Muscular Contraction.”</span> <em>Mathematical Biosciences</em> 55 (1): 89–114. <a href="https://doi.org/10.1016/0025-5564(81)90014-6">https://doi.org/10.1016/0025-5564(81)90014-6</a>.
+</div>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="supplementary-material" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="supplementary-material">Supplementary material</h2>
+<p>In this supplementary material, we explain how an instantaneous decrease in MTC length results in an instantaneous decrease in CE length in the Huxley-type MTC model, and why the magnitude of this CE length change depends on initial CE length. We first contrast the instantaneous responses of the Hill-type and Huxley models, and then show how the relative stiffness of CE and SEE determines how the imposed MTC shortening is distributed between them.</p>
+<p>In a Hill-type MTC model, an instantaneous change in CE force changes CE velocity but does not result in an instantaneous change in CE length. Consequently, the instantaneous (or high-frequency) stiffness CE is infinite, and the imposed MTC length step is therefore entirely taken up by SEE. As explained in <span class="citation" data-cites="kistemaker_vivo_2011">Kistemaker and Rozendaal (<a href="#ref-kistemaker_vivo_2011" role="doc-biblioref">2011</a>)</span> the instantaneous stiffness of the MTC equals that of SEE.</p>
+<p>In a Huxley-type MTC model, attached cross-bridges deform elastically during the instantaneous step, allowing CE length to change immediately. Both CE and SEE therefore accommodate part of the imposed MTC shortening. The instantaneous CE stiffness describes the elastic response of the existing attached cross-bridge population. It differs from the slope of the isometric CE force–length relationship, which compares equilibrium states with different attached cross-bridge populations. Here, we consider only instantaneous stiffness: the force change per unit length change during an instantaneous step before any cross-bridge attachment or detachment can occur.</p>
+<section id="instantaneous-length-changes-in-the-huxley-type-mtc-model" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="instantaneous-length-changes-in-the-huxley-type-mtc-model">Instantaneous length changes in the Huxley-type MTC model</h3>
+<p>The remainder of this supplementary material concerns the Huxley-type MTC model. Writing the pre-release distribution as <span class="math inline">\(n^-(x)\)</span>, CE force before the release <span class="math inline">\(F_{CE}^-\)</span> is:</p>
+<p><span class="math display">\[
+F_{CE}^- = C \int_{-\infty}^{\infty}x\,n^-(x)\,dx
+\]</span> where <span class="math inline">\(C\)</span> is a constant, chosen such that the isometric steady-state distribution at optimum CE length and maximal active state yields maximal isometric CE force. During an instantaneous quick-release, cross-bridge attachment and detachment cannot occur. The existing distribution therefore shifts without changing its shape. A cross-bridge displacement <span class="math inline">\(\Delta x\)</span> yields CE force after the release (<span class="math inline">\(F_{CE}^+\)</span>) of:</p>
+<p><span class="math display">\[
+F_{CE}^+ = C \int_{-\infty}^{\infty}(x+\Delta x)\,n^-(x)\,dx
+\]</span> The resulting change in CE force is therefore:</p>
+<p><span class="math display">\[
+\Delta F_{CE} = C \Delta x \int_{-\infty}^{\infty}\,n^-(x)\,dx
+\]</span></p>
+<p>Here, changes are defined as post-release minus pre-release values, so decreases in CE length and force yield negative values. Because cross-bridge displacement is proportional to CE length change, the instantaneous CE stiffness is:</p>
+<p><span class="math display">\[
+K_{CE}
+=\frac{\partial F_{CE}}{\partial L_{CE}}
+=C\,\frac{dx}{dL_{CE}}
+\int_{-\infty}^{\infty}n^-(x)\,dx
+\]</span></p>
+<p>Note that this derivative describes an instantaneous change in CE length while the attached cross-bridge populations remain fixed. We therefore do not need to take into account the stiffness due to the isometric CE force–length (<span class="math inline">\(F_{isom}^{rel}\)</span>) relationship (see also <span class="citation" data-cites="kistemaker_vivo_2011">Kistemaker and Rozendaal (<a href="#ref-kistemaker_vivo_2011" role="doc-biblioref">2011</a>)</span>). In our model, this relationship affects cross-bridge attachment through:</p>
+<p><span class="math display">\[
+\dot{n}(x) = qF_{isom}^{rel}f(x)-[f(x)+g(x)]n
+\]</span> where <span class="math inline">\(\dot n(x)\)</span> describes the change in fraction of attached cross-bridge at position <span class="math inline">\(x\)</span>. At a fixed CE length, the steady-state distribution is:</p>
+<p><span class="math display">\[
+n_{\mathrm{ss}}(x)
+=qF_{isom}^{rel}\frac{f(x)}{f(x)+g(x)}
+\]</span></p>
+<p>Thus, the CE isometric force–length relationship determines the maximal fraction of attached cross-bridges. During the instantaneous quick-release, each attached cross-bridge changes position from <span class="math inline">\(x\)</span> to <span class="math inline">\(x+\Delta x\)</span>, but remains attached. The distribution therefore shifts according to <span class="math inline">\(n^+(x+\Delta x)=n^-(x)\)</span>: its shape, height, and area remain unchanged. A change in <span class="math inline">\(F_{isom,rel}\)</span> affects subsequent attachment, but does not rescale the distribution during the step. Consequently:</p>
+<p><span class="math display">\[
+K_{CE} = C \frac{dx}{dL_{CE}}\int_{-\infty}^{\infty}n^-(x)\,dx
+\]</span></p>
+<p>Instantaneous CE stiffness of a Huxley-type model is therefore proportional to the area under the attached cross-bridge distribution. In our model, the isometric CE force–length relationship changes the fraction of attached cross-bridges, but not its shape. Consequently, instantaneous CE stiffness is proportional to pre-release CE force: <span class="math inline">\(K_{CE}\propto F_{CE}^-\)</span>.</p>
+<p>SEE force typically increases non-linearly with SEE length above slack length. In this study we modelled a quadratic SEE force–length relationship:</p>
+<p><span class="math display">\[
+F_{SEE}=k_{SEE}(L_{SEE}-L_{SEE}^0)^2
+\]</span></p>
+<p>Thus, SEE stiffness is:</p>
+<p><span class="math display">\[
+K_{SEE}
+=\frac{dF_{SEE}}{dL_{SEE}}
+=2k_{SEE}(L_{SEE}-L_{SEE}^0)
+=2\sqrt{k_{SEE}F_{SEE}}
+\]</span></p>
+<p>With negligible PEE force, CE force change equals SEE force change. Their length changes must also add up to the imposed MTC length change. For a small instantaneous decrease in MTC length, this gives:</p>
+<p><span class="math display">\[
+K_{CE}\Delta L_{CE}=K_{SEE}\Delta L_{SEE},
+\qquad
+\Delta L_{MTC}=\Delta L_{CE}+\Delta L_{SEE}
+\]</span></p>
+<p>Consequently:</p>
+<p><span id="eq-ce-shortening-fraction"><span class="math display">\[
+\frac{\Delta L_{CE}}{\Delta L_{MTC}}
+=\frac{K_{SEE}}{K_{CE}+K_{SEE}}
+\tag{1}\]</span></span></p>
+<p>At shorter CE lengths on the ascending limb of the CE force–length relationship, fewer cross-bridges are attached before the quick-release, reducing instantaneous CE stiffness. This may seem counterintuitive because the isometric CE force–length curve is steeper at these lengths. However, as described above, instantaneous CE stiffness is proportional to <span class="math inline">\(\int n^-(x)\,dx\)</span>, while no cross-bridges can attach or detach during the quick-release. As a result, the slope of the CE isometric force–length relationship does not contribute to instantaneous CE stiffness. Because <span class="math inline">\(K_{CE}\propto F_{CE}^{-}\)</span>, whereas <span class="math inline">\(K_{SEE}\propto\sqrt{F_{CE}^{-}}\)</span> when PEE force is negligible, CE becomes more compliant relative to SEE at shorter initial CE lengths and accommodates more of the imposed shortening.</p>
+<p>For each instantaneous quick-release, we calculated the instantaneous stiffness of CE and SEE by dividing the force decrease in each element by its shortening:</p>
+<p><span class="math display">\[
+\overline{K}_{CE}
+=\frac{F_{CE}^{QR-}-F_{CE}^{QR+}}
+       {L_{CE}^{QR-}-L_{CE}^{QR+}},
+\qquad
+\overline{K}_{SEE}
+=\frac{F_{SEE}^{QR-}-F_{SEE}^{QR+}}
+       {L_{SEE}^{QR-}-L_{SEE}^{QR+}}.
+\]</span></p>
+<p>These stiffness values describe the force decrease per unit shortening during the release. For reference, optimum CE length was 13.2 mm.</p>
+<div class="quarto-embed-nb-cell">
+<div id="cell-supptbl-stiffness" class="cell" data-execution_count="2">
+<div id="supptbl-stiffness" class="cell-output cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-supptbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-supptbl" id="supptbl-stiffness-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table S1: Instantaneous CE stiffness, effective SEE stiffness and instantaneous decrease in CE length for 200-µm quick-releases at different initial CE lengths. Optimum CE length was 13.2 mm. A decrease in CE length is reported as a positive magnitude.
+</figcaption>
+<div aria-describedby="supptbl-stiffness-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div id="urxstnowor" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>
+#urxstnowor table {
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', 'Fira Sans', 'Droid Sans', Arial, sans-serif;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+
+#urxstnowor thead, tbody, tfoot, tr, td, th { border-style: none; }
+ tr { background-color: transparent; }
+#urxstnowor p { margin: 0; padding: 0; }
+ #urxstnowor .gt_table { display: table; border-collapse: collapse; line-height: normal; margin-left: auto; margin-right: auto; color: #333333; font-size: 16px; font-weight: normal; font-style: normal; background-color: #FFFFFF; width: auto; border-top-style: solid; border-top-width: 2px; border-top-color: #A8A8A8; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #A8A8A8; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; }
+ #urxstnowor .gt_caption { padding-top: 4px; padding-bottom: 4px; }
+ #urxstnowor .gt_title { color: #333333; font-size: 125%; font-weight: initial; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; border-bottom-color: #FFFFFF; border-bottom-width: 0; }
+ #urxstnowor .gt_subtitle { color: #333333; font-size: 85%; font-weight: initial; padding-top: 3px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; border-top-color: #FFFFFF; border-top-width: 0; }
+ #urxstnowor .gt_heading { background-color: #FFFFFF; text-align: center; border-bottom-color: #FFFFFF; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #urxstnowor .gt_bottom_border { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #urxstnowor .gt_col_headings { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #urxstnowor .gt_col_heading { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; overflow-x: hidden; }
+ #urxstnowor .gt_column_spanner_outer { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; padding-top: 0; padding-bottom: 0; padding-left: 4px; padding-right: 4px; }
+ #urxstnowor .gt_column_spanner_outer:first-child { padding-left: 0; }
+ #urxstnowor .gt_column_spanner_outer:last-child { padding-right: 0; }
+ #urxstnowor .gt_column_spanner { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; overflow-x: hidden; display: inline-block; width: 100%; }
+ #urxstnowor .gt_spanner_row { border-bottom-style: hidden; }
+ #urxstnowor .gt_group_heading { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; text-align: left; }
+ #urxstnowor .gt_empty_group_heading { padding: 0.5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: middle; }
+ #urxstnowor .gt_from_md> :first-child { margin-top: 0; }
+ #urxstnowor .gt_from_md> :last-child { margin-bottom: 0; }
+ #urxstnowor .gt_row { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; margin: 10px; border-top-style: solid; border-top-width: 1px; border-top-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; overflow-x: hidden; }
+ #urxstnowor .gt_stub { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; }
+ #urxstnowor .gt_indent_1 { text-indent: 5px; }
+ #urxstnowor .gt_indent_2 { text-indent: calc(5px * 2); }
+ #urxstnowor .gt_indent_3 { text-indent: calc(5px * 3); }
+ #urxstnowor .gt_indent_4 { text-indent: calc(5px * 4); }
+ #urxstnowor .gt_indent_5 { text-indent: calc(5px * 5); }
+ #urxstnowor .gt_stub_row_group { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; vertical-align: top; }
+ #urxstnowor .gt_row_group_first td { border-top-width: 2px; }
+ #urxstnowor .gt_row_group_first th { border-top-width: 2px; }
+ #urxstnowor .gt_striped { color: #333333; background-color: #F4F4F4; }
+ #urxstnowor .gt_table_body { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #urxstnowor .gt_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #urxstnowor .gt_first_summary_row { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; }
+ #urxstnowor .gt_last_summary_row_top { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #urxstnowor .gt_grand_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #urxstnowor .gt_first_grand_summary_row_bottom { border-top-style: double; border-top-width: 6px; border-top-color: #D3D3D3; }
+ #urxstnowor .gt_last_grand_summary_row_top { border-bottom-style: double; border-bottom-width: 6px; border-bottom-color: #D3D3D3; }
+ #urxstnowor .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #urxstnowor .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #urxstnowor .gt_left { text-align: left; }
+ #urxstnowor .gt_center { text-align: center; }
+ #urxstnowor .gt_right { text-align: right; font-variant-numeric: tabular-nums; }
+ #urxstnowor .gt_font_normal { font-weight: normal; }
+ #urxstnowor .gt_font_bold { font-weight: bold; }
+ #urxstnowor .gt_font_italic { font-style: italic; }
+ #urxstnowor .gt_super { font-size: 65%; }
+ #urxstnowor .gt_footnotes { color: font-color(#FFFFFF); background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #urxstnowor .gt_footnote { margin: 0px; font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; }
+ #urxstnowor .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #urxstnowor .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #urxstnowor .gt_footnote_marks { font-size: 75%; vertical-align: 0.4em; position: initial; }
+ #urxstnowor .gt_asterisk { font-size: 100%; vertical-align: 0; }
+ 
+</style>
+
+<table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="gt_col_headings header">
+<th id="Pre-release-CE-length-[mm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Pre-release CE length [mm]</th>
+<th id="Effective-CE-stiffness-[N/mm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Effective CE stiffness [N/mm]</th>
+<th id="Effective-SEE-stiffness-[N/mm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Effective SEE stiffness [N/mm]</th>
+<th id="Instantaneous-decrease-in-CE-length-[µm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Instantaneous decrease in CE length [µm]</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="odd">
+<td class="gt_row gt_center">12.9</td>
+<td class="gt_row gt_center">246.7</td>
+<td class="gt_row gt_center">14.1</td>
+<td class="gt_row gt_center">10.8</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center">10.1</td>
+<td class="gt_row gt_center">191.5</td>
+<td class="gt_row gt_center">12.4</td>
+<td class="gt_row gt_center">12.1</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center">7.7</td>
+<td class="gt_row gt_center">74.3</td>
+<td class="gt_row gt_center">7.5</td>
+<td class="gt_row gt_center">18.2</td>
+</tr>
+</tbody>
+</table>
+
+
+</div>
+</div>
+</figure>
+</div>
+</div>
+</div>
+<p>Near optimum CE length, CE was approximately 17 times stiffer than SEE. At 59% of optimum CE length, it was only 10 times stiffer. CE therefore took up more of the same 200 µm MTC shortening: 18.2 µm at the shorter CE length, compared with 10.8 µm near optimum CE length.</p>
+<p>The relative stiffness of CE and SEE thus determines how the imposed MTC shortening is divided between CE and SEE (<a href="#eq-ce-shortening-fraction" class="quarto-xref">Equation&nbsp;1</a>). For small instantaneous releases from the same initial CE length, a larger imposed MTC shortening produces more shortening of both elements, while their relative contributions remain approximately constant (see table below).</p>
+<div class="quarto-embed-nb-cell">
+<div id="cell-supptbl-amplitude" class="cell" data-execution_count="26">
+<div id="supptbl-amplitude" class="cell-output cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-supptbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-supptbl" id="supptbl-amplitude-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table S2: Instantaneous decrease in CE length for different imposed decreases in MTC length from the same initial state (CE length: 12.9 mm <span class="math inline">\(\approx\)</span> 98% <span class="math inline">\(L_{CE}^{opt}\)</span>; CE force: 13.2 N). A decrease in CE length is reported as a positive magnitude.
+</figcaption>
+<div aria-describedby="supptbl-amplitude-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div id="rhdkeuozqz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>
+#rhdkeuozqz table {
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', 'Fira Sans', 'Droid Sans', Arial, sans-serif;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+
+#rhdkeuozqz thead, tbody, tfoot, tr, td, th { border-style: none; }
+ tr { background-color: transparent; }
+#rhdkeuozqz p { margin: 0; padding: 0; }
+ #rhdkeuozqz .gt_table { display: table; border-collapse: collapse; line-height: normal; margin-left: auto; margin-right: auto; color: #333333; font-size: 16px; font-weight: normal; font-style: normal; background-color: #FFFFFF; width: auto; border-top-style: solid; border-top-width: 2px; border-top-color: #A8A8A8; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #A8A8A8; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; }
+ #rhdkeuozqz .gt_caption { padding-top: 4px; padding-bottom: 4px; }
+ #rhdkeuozqz .gt_title { color: #333333; font-size: 125%; font-weight: initial; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; border-bottom-color: #FFFFFF; border-bottom-width: 0; }
+ #rhdkeuozqz .gt_subtitle { color: #333333; font-size: 85%; font-weight: initial; padding-top: 3px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; border-top-color: #FFFFFF; border-top-width: 0; }
+ #rhdkeuozqz .gt_heading { background-color: #FFFFFF; text-align: center; border-bottom-color: #FFFFFF; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #rhdkeuozqz .gt_bottom_border { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #rhdkeuozqz .gt_col_headings { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; }
+ #rhdkeuozqz .gt_col_heading { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; overflow-x: hidden; }
+ #rhdkeuozqz .gt_column_spanner_outer { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: bold; text-transform: inherit; padding-top: 0; padding-bottom: 0; padding-left: 4px; padding-right: 4px; }
+ #rhdkeuozqz .gt_column_spanner_outer:first-child { padding-left: 0; }
+ #rhdkeuozqz .gt_column_spanner_outer:last-child { padding-right: 0; }
+ #rhdkeuozqz .gt_column_spanner { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: bottom; padding-top: 5px; padding-bottom: 5px; overflow-x: hidden; display: inline-block; width: 100%; }
+ #rhdkeuozqz .gt_spanner_row { border-bottom-style: hidden; }
+ #rhdkeuozqz .gt_group_heading { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; text-align: left; }
+ #rhdkeuozqz .gt_empty_group_heading { padding: 0.5px; color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; vertical-align: middle; }
+ #rhdkeuozqz .gt_from_md> :first-child { margin-top: 0; }
+ #rhdkeuozqz .gt_from_md> :last-child { margin-bottom: 0; }
+ #rhdkeuozqz .gt_row { padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; margin: 10px; border-top-style: solid; border-top-width: 1px; border-top-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3; vertical-align: middle; overflow-x: hidden; }
+ #rhdkeuozqz .gt_stub { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; }
+ #rhdkeuozqz .gt_indent_1 { text-indent: 5px; }
+ #rhdkeuozqz .gt_indent_2 { text-indent: calc(5px * 2); }
+ #rhdkeuozqz .gt_indent_3 { text-indent: calc(5px * 3); }
+ #rhdkeuozqz .gt_indent_4 { text-indent: calc(5px * 4); }
+ #rhdkeuozqz .gt_indent_5 { text-indent: calc(5px * 5); }
+ #rhdkeuozqz .gt_stub_row_group { color: #333333; background-color: #FFFFFF; font-size: 100%; font-weight: initial; text-transform: inherit; border-right-style: solid; border-right-width: 2px; border-right-color: #D3D3D3; padding-left: 5px; padding-right: 5px; vertical-align: top; }
+ #rhdkeuozqz .gt_row_group_first td { border-top-width: 2px; }
+ #rhdkeuozqz .gt_row_group_first th { border-top-width: 2px; }
+ #rhdkeuozqz .gt_striped { color: #333333; background-color: #F4F4F4; }
+ #rhdkeuozqz .gt_table_body { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #rhdkeuozqz .gt_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #rhdkeuozqz .gt_first_summary_row { border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; }
+ #rhdkeuozqz .gt_last_summary_row_top { border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; }
+ #rhdkeuozqz .gt_grand_summary_row { color: #333333; background-color: #FFFFFF; text-transform: inherit; padding-top: 8px; padding-bottom: 8px; padding-left: 5px; padding-right: 5px; }
+ #rhdkeuozqz .gt_first_grand_summary_row_bottom { border-top-style: double; border-top-width: 6px; border-top-color: #D3D3D3; }
+ #rhdkeuozqz .gt_last_grand_summary_row_top { border-bottom-style: double; border-bottom-width: 6px; border-bottom-color: #D3D3D3; }
+ #rhdkeuozqz .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #rhdkeuozqz .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #rhdkeuozqz .gt_left { text-align: left; }
+ #rhdkeuozqz .gt_center { text-align: center; }
+ #rhdkeuozqz .gt_right { text-align: right; font-variant-numeric: tabular-nums; }
+ #rhdkeuozqz .gt_font_normal { font-weight: normal; }
+ #rhdkeuozqz .gt_font_bold { font-weight: bold; }
+ #rhdkeuozqz .gt_font_italic { font-style: italic; }
+ #rhdkeuozqz .gt_super { font-size: 65%; }
+ #rhdkeuozqz .gt_footnotes { color: font-color(#FFFFFF); background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #rhdkeuozqz .gt_footnote { margin: 0px; font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; }
+ #rhdkeuozqz .gt_sourcenotes { color: #333333; background-color: #FFFFFF; border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #rhdkeuozqz .gt_sourcenote { font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; text-align: left; }
+ #rhdkeuozqz .gt_footnote_marks { font-size: 75%; vertical-align: 0.4em; position: initial; }
+ #rhdkeuozqz .gt_asterisk { font-size: 100%; vertical-align: 0; }
+ 
+</style>
+
+<table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="gt_col_headings header">
+<th id="Imposed-MTC-shortening-[µm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Imposed MTC shortening [µm]</th>
+<th id="Instantaneous-decrease-in-CE-length-[µm]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Instantaneous decrease in CE length [µm]</th>
+<th id="CE-shortening-/-MTC-shortening-[%]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">CE shortening / MTC shortening [%]</th>
+<th id="CE-force-after-release-[N]" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">CE force after release [N]</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="odd">
+<td class="gt_row gt_center">100.0</td>
+<td class="gt_row gt_center">5.6</td>
+<td class="gt_row gt_center">5.6</td>
+<td class="gt_row gt_center">11.8</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center">200.0</td>
+<td class="gt_row gt_center">10.8</td>
+<td class="gt_row gt_center">5.4</td>
+<td class="gt_row gt_center">10.5</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center">400.0</td>
+<td class="gt_row gt_center">20.5</td>
+<td class="gt_row gt_center">5.1</td>
+<td class="gt_row gt_center">8.2</td>
+</tr>
+</tbody>
+</table>
+
+
+</div>
+</div>
+</figure>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>All content licensed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> <i class="fa-brands fa-creative-commons" aria-label="creative-commons"></i> <i class="fa-brands fa-creative-commons-by" aria-label="creative-commons-by"></i> <i class="fa-brands fa-creative-commons-nc" aria-label="creative-commons-nc"></i> <i class="fa-brands fa-creative-commons-sa" aria-label="creative-commons-sa"></i></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Made with <a href="https://quarto.org/">Quarto</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
