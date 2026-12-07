@@ -1,0 +1,205 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #000000;
+$font-family-sans-serif: "Myriad Pro", Arial, sans-serif;
+$presentation-heading-font: "Myriad Pro", Arial, sans-serif;
+$presentation-heading-color: #000000;
+$presentation-font-size-root: 28px;
+$link-color: #178581;
+/*-- scss:rules --*/
+.reveal h2 { font-size: 1.4em; font-weight: 600; text-align: center; margin: 0 0 20px; padding: 16px 0; border-bottom: 1px solid #d0d0d0; }
+.cover-slide > h2 { display: none; }
+.cover-layout { height: 660px; display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 50px; }
+.cover-copy { text-align: left; color: #000000; padding-left: 30px; }
+.reveal .cover-copy h1 { color: #000000; font-size: 2.65em; line-height: 1.05; text-transform: none; margin: 28px 0; }
+.reveal .eyebrow { font-size: 15px; letter-spacing: 2px; color: #000000; }
+.cover-rule { height: 3px; width: 110px; background: #d53540; margin: 30px 0; }
+.reveal .cover-question { font-size: 25px; line-height: 1.5; color: #000000; }
+.reveal .thesis-cover { height: 640px; max-height: none; margin: 0; box-shadow: 0 10px 40px #ffffff14; }
+.muscle-stages { height: 560px; display: flex; justify-content: center; }
+.reveal .stage-panel { height: 560px; width: 747px; max-height: none; max-width: 100%; object-fit: contain; margin: 0; }
+.stage-panel[hidden] { display: none !important; }
+.stage-navigation { display: flex; gap: 10px; justify-content: center; margin-top: 10px; }
+.stage-navigation button { border: 1px solid #cbd0cb; border-radius: 7px; padding: 9px 17px; background: transparent; color: #000000; font: inherit; font-size: 16px; cursor: pointer; }
+.stage-navigation button[aria-pressed="true"] { background: #233647; color: #fff; }
+.stage-navigation button:focus-visible { outline: 3px solid #178581; }
+.stage-marker { position: absolute; width: 0; height: 0; pointer-events: none; }
+.reveal .trajectory-frame { width: 100%; height: 630px; border: 0; margin: 0; max-height: none; max-width: none; }
+
+/* Slide 3: eerst de combinaties, daarna de onderzoeksaanpak. */
+.approach-stack { display: grid; height: 545px; align-items: center; }
+.approach-stack > div { grid-area: 1 / 1; width: 100%; }
+.reveal .setup-line { text-align: center; font-size: 26px; color: #000000; margin: 0 0 48px; }
+.combination-equation { display: grid; grid-template-columns: 1fr 30px 1.1fr 30px 1fr 30px 1.2fr; align-items: center; gap: 12px; text-align: center; padding: 0 45px; }
+.combination-equation > div { display: flex; flex-direction: column; gap: 16px; }
+.combination-equation strong { font-size: 104px; line-height: 1; font-weight: 600; }
+.combination-equation span { font-size: 19px; white-space: nowrap; }
+.combination-equation > b { font-size: 37px; font-weight: 400; margin-top: -36px; color: #8a959a; }
+.combination-total { border-left: 1px solid #dce0e1; }
+.combination-total strong { color: #bd5261; }
+.stimulation-question { display: flex; justify-content: center; align-items: center; gap: 24px; margin-top: 52px; }
+.question-plus { font-size: 46px; color: #8a959a; }
+.reveal .stimulation-question p { font-size: 25px; line-height: 1.65; margin: 0; }
+.research-workflow { display: grid; grid-template-columns: 1fr 30px 1fr 30px 1fr 30px 1fr; gap: 6px; align-items: center; padding: 0 14px; }
+.workflow-step { min-height: 255px; border-top: 3px solid #233647; padding: 22px 13px; }
+.step-number { font-size: 19px; color: #7d898e; letter-spacing: 2px; }
+.reveal .workflow-step h3 { font-size: 27px; font-weight: 600; margin: 22px 0 20px; white-space: nowrap; }
+.reveal .workflow-step p { font-size: 20px; line-height: 1.6; margin: 0; }
+.workflow-step small { display: block; font-size: 15px; color: #000000; margin-top: 22px; }
+.workflow-arrow { font-size: 29px; color: #8a959a; }
+
+/* Slide 4: twee afzonderlijk te bedienen ingangen van de proefopstelling. */
+.reveal .experiment-subtitle { font-size: 25px; color: #000000; margin: 0 0 12px; }
+.reveal .experiment-schematic { display: block; width: 100%; height: 450px; margin: 55px 0 0; }
+.reveal .experiment-takeaway { margin: 20px 0 0; text-align: center; font-size: 27px; font-weight: 600; }
+
+// Resultaten: grote figuren, vaste positie tijdens de opbouw.
+.reveal .results-slide > p { font-size: 24px; }
+.reveal .correlation-figure { width: 1160px; height: 435px; object-fit: contain; margin: 10px 0; }
+.reveal .results-message { font-size: 25px; text-align: center; margin: 18px 0 0; }
+.reveal .optimization-stack { display: grid; }
+.reveal .optimization-stage { grid-area: 1 / 1; }
+.reveal .optimization-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.reveal .optimization-stage .optimization-panels img { display: block; width: 100%; height: 390px; object-fit: contain; }
+.reveal .optimization-panels .results-message { margin: 12px auto 0; max-width: 540px; text-align: center; }
+.reveal .optimization-question { font-size: 26px; margin: 10px 0 15px; }
+.reveal .optimization-stage img { width: 1160px; height: 405px; object-fit: contain; margin: 0; }
+
+.reveal .optimization-stage img.power-fts-figure, .reveal .optimization-stage img.single-optimization-figure { width: 580px; display: block; margin: 0 auto; }
+
+.reveal .closing-intro { font-size: 27px; margin-top: 25px; }
+.reveal .power-comparison { margin: 65px 30px 40px 0; }
+.reveal .power-row { display: grid; grid-template-columns: 335px 1fr; align-items: center; gap: 30px; margin: 35px 0; }
+.reveal .power-label { font-size: 29px; }
+.reveal .power-label small { display: block; font-size: 18px; line-height: 1.5; margin-top: 7px; color: #000000; }
+.reveal .power-track { background: #f0f1f2; height: 85px; border-radius: 5px; }
+.reveal .power-bar { height: 100%; display: flex; align-items: center; justify-content: flex-end; border-radius: 5px; }
+.reveal .power-bar span { color: white; font-size: 36px; padding-right: 24px; }
+.reveal .individual { background: #233647; }
+.reveal .cycling { background: #cb6100; }
+.reveal .closing-question { font-size: 34px; text-align: center; margin-top: 50px; }
+.reveal .closing-slide .model-footnote { font-size: 15px; color: #000000; margin-top: 30px; }
+.reveal .skeleton-layout { display: grid; grid-template-columns: 1fr 1.2fr; align-items: center; gap: 70px; margin-top: 10px; }
+.reveal .joint-illustration svg { width: 390px; height: 310px; }
+.reveal .joint-illustration { text-align: center; }
+.reveal .joint-illustration p { font-size: 24px; margin: 0; }
+.reveal .skeleton-result { text-align: center; }
+.reveal .skeleton-result p { font-size: 25px; margin: 12px 0; }
+.reveal .large-percentage { font-size: 112px; font-weight: 600; color: #2b7338; line-height: 1.15; }
+.reveal .large-percentage span { font-size: 65px; }
+.reveal .mini-power-track { background: #e9ece9; width: 85%; margin: 26px auto; height: 18px; }
+.reveal .mini-power-track span { display: block; width: 85%; height: 100%; background: #2b7338; }
+.reveal .closing-takeaway { font-size: 29px; text-align: center; margin: 30px 0 0; }
+.reveal .cycling-gap { display: grid; grid-template-columns: 1fr 220px 1fr; align-items: center; text-align: center; margin-top: 20px; }
+.reveal .cycling-gap > div > span { display: block; font-size: 21px; }
+.reveal .cycling-gap .gap-value { font-size: 72px; font-weight: 600; color: #2b7338; }
+.reveal .cycling-gap .cycling-value { color: #cb6100; }
+.reveal .gap-arrow > span { font-size: 48px !important; color: #8b9195; }
+.reveal .gap-arrow strong { font-size: 24px; }
+.reveal .cycling-constraints { display: flex; align-items: center; justify-content: center; gap: 30px; margin: 15px 0; }
+.reveal .pedal-diagram svg { height: 150px; width: 195px; }
+.reveal .cycling-constraints p { font-size: 25px; line-height: 1.6; }
+.reveal .design-opportunity { text-align: center; border-top: 2px solid #dee3df; padding-top: 16px; }
+.reveal .design-opportunity p { font-size: 30px; margin: 0 0 8px; line-height: 1.35; }
+.reveal .design-opportunity span { font-size: 20px; color: #000000; }
+
+.reveal #arm-power, .reveal #arm-workloop { display: block; width: 100%; height: 525px; font-family: "Myriad Pro", sans-serif; }
+
+/* Dezelfde schaal en balkstijl op de twee opeenvolgende vergelijkingsslides. */
+.reveal .whole-leg { background: #2b7338; }
+.reveal .whole-leg-comparison { margin: 30px 30px 20px 0; }
+.reveal .whole-leg-comparison .power-row { margin: 22px 0; }
+.reveal .whole-leg-comparison .power-track { height: 76px; }
+.reveal #gedeeld-skelet .closing-takeaway { margin-top: 24px; }
+.reveal #gedeeld-skelet .model-footnote { text-align: center; margin-top: 18px; }
+.reveal #fietsen-en-vooruitblik .cycling-constraints { margin: 45px 0; }
+.reveal #fietsen-en-vooruitblik .pedal-diagram svg { width: 260px; height: 200px; }
+.reveal #fietsen-en-vooruitblik .design-opportunity { padding-top: 28px; }
+
+.reveal .leg-story-stack { display: grid; }
+.reveal .leg-story-stage { grid-area: 1 / 1; }
+.reveal .leg-explanation { text-align: center; padding-top: 35px; }
+.reveal .leg-premise { font-size: 36px; line-height: 1.35; margin: 0 0 22px; }
+.reveal .leg-reason { font-size: 25px; line-height: 1.5; margin: 0; }
+.reveal .leg-method { margin-top: 40px; border-top: 2px solid #dee3df; padding-top: 22px; }
+.reveal .leg-method p { font-size: 25px; margin: 8px 0; }
+.reveal .joint-angle-labels { display: flex; justify-content: center; align-items: center; gap: 30px; margin: 18px 0; }
+.reveal .joint-angle-labels span { font-size: 32px; color: #2b7338; font-weight: 600; }
+.reveal .joint-angle-labels b { font-size: 25px; font-weight: 400; }
+
+.reveal .leg-comparison-layout { grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 25px; align-items: center; }
+.reveal .leg-comparison-layout .leg-explanation { padding-top: 0; }
+.reveal .leg-comparison-layout .leg-premise { font-size: 30px; }
+.reveal .leg-comparison-layout .leg-method { margin-top: 25px; }
+.reveal .leg-comparison-layout .whole-leg-comparison { margin: 0; }
+.reveal .leg-comparison-layout .power-row { display: block; margin: 0 0 20px; }
+.reveal .leg-comparison-layout .power-label { font-size: 23px; margin-bottom: 7px; }
+.reveal .leg-comparison-layout .power-label small { font-size: 16px; margin-top: 0; }
+.reveal .leg-comparison-layout .power-track { height: 48px; }
+.reveal .leg-comparison-layout .power-bar span { font-size: 28px; padding-right: 14px; }
+.reveal #gedeeld-skelet .leg-bars .model-footnote { margin: 10px 0 0; font-size: 14px; }
+.reveal #gedeeld-skelet .closing-takeaway small { font-size: 18px; }
+
+.reveal .leg-comparison-layout .power-row { margin-bottom: 0; }
+.reveal .leg-comparison-layout .power-drop-arrow { display: block; width: 100%; height: 44px; margin: 3px 0 7px; overflow: visible; }
+
+.reveal .whole-leg-results { display: block; width: 100%; height: 465px; margin-top: 15px; font-family: "Myriad Pro", sans-serif; }
+.reveal #vermogen-been .closing-takeaway { margin-top: 6px; }
+.reveal #vermogen-been .closing-takeaway small { font-size: 18px; }
+
+.reveal .future-intro { text-align: center; }
+.reveal .future-design-example { display: flex; align-items: center; gap: 40px; margin: 40px 0 35px; }
+.reveal .future-design-example svg { flex: 0 0 570px; width: 570px; height: 235px; font-family: "Myriad Pro", sans-serif; }
+.reveal .future-design-example > p { font-size: 29px; line-height: 1.5; }
+
+.reveal #workloop-work { display: block; width: 100%; height: 550px; font-family: "Myriad Pro", sans-serif; }
+
+.reveal .experiment-schematic.experiment-with-workloop { height: 550px; margin-top: 0; }
+
+.reveal .human-setup svg { display: block; width: 100%; height: 430px; font-family: "Myriad Pro", sans-serif; }
+.reveal .human-task { text-align: center; font-size: 24px; margin: 8px 0 0; }
+.reveal .human-result img { display: block; width: 100%; height: auto; margin: 0; }
+.reveal .human-takeaway { font-size: 26px; text-align: center; line-height: 1.35; margin: 15px 0 0; }
+
+.reveal .human-task p, .reveal .human-takeaway p, .reveal .human-result > p { margin: 0; }
+
+.reveal .research-question { max-width: 1080px; margin: 75px auto 65px; text-align: center; font-size: 39px; line-height: 1.4; }
+.reveal .research-question-flow { align-items: center; text-align: center; }
+.reveal .research-question-flow .column { font-size: 27px; line-height: 1.45; }
+.reveal .research-question-flow .question-arrow { font-size: 36px; color: #7f929b; }
+.reveal .research-question-flow p { margin: 0; }
+
+
+// Last slide: center the handbike comparison below the slide title.
+.reveal .cycling-slide .cycling-layers { display: grid; min-height: 610px; align-items: center; }
+.reveal .cycling-slide .cycling-layers > div { grid-area: 1 / 1; min-width: 0; }
+.reveal .cycling-subtitle { text-align: center; color: #61747e; font-size: 23px; margin: 0 0 12px; }
+.reveal .cycling-subtitle p { margin: 0; }
+.reveal .cycling-columns { gap: 34px; }
+.reveal .cycling-columns h3 { text-align: center; font-size: 25px; font-weight: 600; margin: 0; color: #233647; }
+.reveal .cycling-columns .column:last-child h3 { color: #ad4658; }
+.reveal #cycling-reference, .reveal #cycling-optimized { width: 100%; height: 447px; display: block; font-family: "Myriad Pro", Arial, sans-serif; overflow: visible; }
+.reveal .cycling-playback-note { text-align: center; color: #778890; font-size: 17px; margin-top: 3px; }
+.reveal .cycling-playback-note p { margin: 0; }
+.reveal .cycling-future-lead { text-align: center; font-size: 29px; margin: 26px 0 18px; }
+.reveal .cycling-path-options { display: block; width: 100%; height: 210px; font-family: "Myriad Pro", Arial, sans-serif; }
+.reveal .cycling-final-message { max-width: 1020px; margin: 32px auto 22px; text-align: center; font-size: 37px; line-height: 1.25; color: #233647; }
+.reveal .cycling-final-message strong { color: #ad4658; }
+.reveal .cycling-research-question { text-align: center; font-size: 23px; color: #61747e; }
+
+// Print a real image: browser PDF export can omit CSS slide backgrounds.
+.reveal .cover-print-image { display: none; }
+html.print-pdf .reveal .slides section.cover-slide {
+  height: 720px !important;
+}
+html.print-pdf .reveal .slides section.cover-slide > .cover-print-image {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+}
