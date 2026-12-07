@@ -1,0 +1,4 @@
+@font-face { font-family: "Myriad Pro"; src: url("fonts/MyriadPro-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Myriad Pro"; src: url("fonts/MyriadPro-Semibold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Myriad Pro"; src: url("fonts/MyriadPro-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Myriad Pro"; src: url("fonts/MyriadPro-It.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: block; }
